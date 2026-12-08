@@ -125184,5 +125184,545 @@
     "explanation": "CORRECT: [While rates vary, initial RCT generally heals around 85% of cases with lesions, while retreatment is slightly lower, around 80%.] INCORRECT: A - [These rates are over-optimistic for teeth with existing lesions]; C - [These are slightly lower than reported for initial RCT in most modern studies]; D - [Retreatment success is higher than 75% when performed by specialists.] CLINICAL PEARL: [The presence of a preoperative radiolucency is the single most significant negative prognostic factor for both initial treatment and retreatment.] REFERENCE: [The Toronto Study Phase I-IV]",
     "clinicalPearl": "The presence of a pre-existing periapical lesion significantly reduces the success rate of endodontic procedures by approximately 10-15% compared to teeth without lesions.",
     "reference": "The Toronto Study Phase I-IV"
+  },
+  {
+    "question": "Which specific property of 17% Ethylenediaminetetraacetic acid (EDTA) is most critical during the final irrigation protocol to ensure the efficacy of subsequent intracanal medicaments?",
+    "options": [
+      "Dissolution of the organic collagen matrix",
+      "Chelation of inorganic hydroxyapatite ions",
+      "Proteolytic breakdown of bacterial biofilms",
+      "Neutralization of sodium hypochlorite ions"
+    ],
+    "correctAnswer": 1,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 1,
+    "explanation": "CORRECT: EDTA is a chelating agent that reacts with the calcium ions in hydroxyapatite, effectively removing the inorganic component of the smear layer. INCORRECT: A - Dissolution of organic material is the primary role of Sodium Hypochlorite, not EDTA; C - EDTA has minimal antibacterial or proteolytic activity against biofilms; D - While EDTA can interact with NaOCl, its primary clinical purpose is not neutralization but smear layer removal. CLINICAL PEARL: Use EDTA for 1 minute as a final rinse to open dentinal tubules, but avoid prolonged exposure to prevent excessive dentin erosion. REFERENCE: AAE Position Statement on Irrigation",
+    "clinicalPearl": "Limit 17% EDTA exposure to 60 seconds to prevent significant erosive changes to the peritubular and intertubular dentin.",
+    "reference": "AAE Position Statement 2011"
+  },
+  {
+    "question": "Which mechanism best explains the resistance of Enterococcus faecalis to Calcium Hydroxide intracanal medicament in persistent endodontic infections?",
+    "options": [
+      "Production of catalase to neutralize hydroxyl ions",
+      "Active proton pump to maintain internal pH levels",
+      "Formation of a thick extracellular polysaccharide matrix",
+      "Ability to undergo phenotypic switching to a spore form"
+    ],
+    "correctAnswer": 1,
+    "category": "Microbiology & Biofilms",
+    "tier": 1,
+    "explanation": "CORRECT: E. faecalis possesses a proton pump mechanism that allows it to maintain its internal cytoplasmic pH by pumping out H+ ions, resisting the high pH of Ca(OH)2. INCORRECT: A - Catalase deals with oxidative stress, not high pH; C - Biofilm formation helps, but the specific resistance to Ca(OH)2 is largely attributed to pH regulation; D - E. faecalis does not form spores. CLINICAL PEARL: Because E. faecalis resists Ca(OH)2, mechanical debridement and 2% Chlorhexidine are often used in retreatment cases. REFERENCE: Evans et al. 2002",
+    "clinicalPearl": "E. faecalis maintains pH homeostasis via a proton pump, making Calcium Hydroxide less effective in its eradication compared to other species.",
+    "reference": "Evans et al. 2002 (International Endodontic Journal)"
+  },
+  {
+    "question": "A 42-year-old male presents with persistent pain in the upper right quadrant after root canal treatment on tooth 16 one year ago. A small-field CBCT is performed. In the axial view of the mesio-buccal root at the coronal third, a radiolucency is noted palatal to the obturated MB1 canal. What is the most likely clinical implication of this finding?",
+    "options": [
+      "Presence of a vertical root fracture",
+      "An untreated and infected MB2 canal",
+      "A strip perforation into the furcation",
+      "Over-instrumentation of the MB1 canal"
+    ],
+    "correctAnswer": 1,
+    "category": "CBCT Interpretation",
+    "tier": 2,
+    "explanation": "CORRECT: The MB2 canal is almost always located palatal to the MB1; a radiolucency in this specific axial location strongly suggests untreated necrotic tissue in the MB2. INCORRECT: A - A fracture typically presents with a 'halo' or 'J-shaped' radiolucency rather than a localized spot on the axial view; C - A strip perforation would likely show the obturation material exiting the root wall; D - Over-instrumentation would show apical, not coronal-third, radiolucency. CLINICAL PEARL: CBCT axial slices are the gold standard for identifying the location of the MB2 canal before attempting retreatment. REFERENCE: AAE/AAOMR Joint Position Statement",
+    "clinicalPearl": "The MB2 canal in maxillary first molars is present in over 90% of cases; its neglect is a leading cause of post-treatment apical periodontitis.",
+    "reference": "AAE/AAOMR Joint Position Statement 2015"
+  },
+  {
+    "question": "A 50-year-old patient presents with tooth 46. Examination reveals a 10mm probing depth on the mid-buccal aspect, while all other sites probe 3mm. The tooth is non-vital to cold and EPT. Radiographs show a radiolucency extending from the furcation to the apex. There is no evidence of generalized periodontitis. What is the most likely diagnosis?",
+    "options": [
+      "Primary periodontal lesion with secondary endodontic involvement",
+      "Primary endodontic lesion with secondary periodontal involvement",
+      "True combined lesion with independent pathogens",
+      "Localized aggressive periodontitis with pulp necrosis"
+    ],
+    "correctAnswer": 1,
+    "category": "Endo-Perio Lesions",
+    "tier": 2,
+    "explanation": "CORRECT: A localized deep pocket in a non-vital tooth with no generalized bone loss typically indicates a primary endodontic infection that has drained through the sulcus (pseudopocket). INCORRECT: A - Primary periodontal lesions usually present with generalized bone loss and the pulp remains vital initially; C - True combined lesions require evidence of both independent disease processes meeting; D - Localized aggressive periodontitis (now Stage III/IV Grade C) follows specific patterns and doesn't usually cause isolated pulp death. CLINICAL PEARL: Always perform root canal treatment first for primary endo/secondary perio lesions; the pocket may resolve without periodontal intervention. REFERENCE: Simon et al. 1972",
+    "clinicalPearl": "In primary endodontic lesions with secondary periodontal involvement, the prognosis depends entirely on the success of the endodontic therapy.",
+    "reference": "Simon, Glick, and Frank 1972"
+  },
+  {
+    "question": "A clinician is obturating tooth 22 using a single-cone technique with a premixed bioceramic sealer. Which physical property of this material is most critical for the success of this technique compared to resin-based sealers?",
+    "options": [
+      "High solubility in the presence of tissue fluids",
+      "Dimensional stability and slight expansion upon setting",
+      "Low pH during the setting reaction to kill bacteria",
+      "Significant shrinkage to allow for retreatability"
+    ],
+    "correctAnswer": 1,
+    "category": "Bioceramics & Materials Science",
+    "tier": 2,
+    "explanation": "CORRECT: Bioceramic sealers are dimensionally stable and exhibit slight expansion (0.1%), which ensures a tight seal in a single-cone technique where the sealer volume is higher. INCORRECT: A - Sealers should have low solubility; B - Bioceramics have a high pH (approx 12), not low; D - Resin sealers shrink, whereas bioceramics do not, which is why resin sealers require thin layers. CLINICAL PEARL: The single-cone technique is only acceptable with bioceramic sealers because they do not shrink upon setting. REFERENCE: Koch and Brave 2009",
+    "clinicalPearl": "Bioceramic sealers are considered 'non-shrinking' and bioactive, making them ideal for the single-cone obturation technique.",
+    "reference": "Koch and Brave 2009 (Endodontic Practice)"
+  },
+  {
+    "question": "A 55-year-old female presents for nonsurgical retreatment of tooth 11. The previous gutta-percha (GP) obturation is dense and reaches the apex. Which solvent is considered the most effective for softening GP while maintaining the best safety profile compared to chloroform?",
+    "options": [
+      "Methyl ethyl ketone",
+      "Orange oil (d-limonene)",
+      "Eucalyptol oil",
+      "Xylol (Xylene)"
+    ],
+    "correctAnswer": 1,
+    "category": "Nonsurgical Retreatment",
+    "tier": 2,
+    "explanation": "CORRECT: Orange oil (d-limonene) is an effective solvent for gutta-percha and is generally considered safer and less irritating than xylene or chloroform. INCORRECT: A - Methyl ethyl ketone is not a standard endodontic solvent; C - Eucalyptol is effective only when heated; D - Xylol is effective but more toxic than orange oil. CLINICAL PEARL: While chloroform is the fastest solvent, orange oil provides a balance of efficacy and biocompatibility in a clinical setting. REFERENCE: Mushtaq et al. 2012",
+    "clinicalPearl": "Orange oil is a biocompatible and effective alternative to chloroform for softening gutta-percha during retreatment.",
+    "reference": "Mushtaq et al. 2012 (Journal of Conservative Dentistry)"
+  },
+  {
+    "question": "During endodontic microsurgery on tooth 11, the clinician performs a 3mm root-end resection. According to the principles of 'Modern Microsurgery' (Kim & Kratchman), what is the most appropriate angle for the resection bevel?",
+    "options": [
+      "0 degrees (perpendicular to the long axis)",
+      "30 degrees toward the buccal aspect",
+      "45 degrees toward the buccal aspect",
+      "15 degrees toward the palatal aspect"
+    ],
+    "correctAnswer": 0,
+    "category": "Surgical Endodontics",
+    "tier": 2,
+    "explanation": "CORRECT: Modern microsurgery advocates for a 0-degree bevel to minimize the number of exposed dentinal tubules and prevent leakage. INCORRECT: B - 30 degrees was common in traditional surgery but is now discouraged; C - 45 degrees is considered outdated and leads to higher failure rates; D - Bevels are rarely angled palatally. CLINICAL PEARL: A 0-degree bevel reduces the surface area of the resection and prevents the 'shaving' of the root that leaves potential canals missed. REFERENCE: Kim and Kratchman 2006",
+    "clinicalPearl": "Modern endodontic microsurgery utilizes a 0-degree bevel to minimize apical leakage and reduce the exposure of dentinal tubules.",
+    "reference": "Kim and Kratchman 2006 (Journal of Endodontics)"
+  },
+  {
+    "question": "A 9-year-old child presents with a 1mm pulp exposure on tooth 21 following a trauma that occurred 2 hours ago. The apex is open (stage 4). What is the most appropriate management to ensure apexogenesis?",
+    "options": [
+      "Direct pulp capping with Calcium Hydroxide",
+      "Cvek (partial) pulpotomy with Biodentine",
+      "Full pulpotomy with Mineral Trioxide Aggregate",
+      "Total pulpectomy followed by apexification"
+    ],
+    "correctAnswer": 1,
+    "category": "Vital Pulp Therapy",
+    "tier": 2,
+    "explanation": "CORRECT: A Cvek pulpotomy (removal of 1-2mm of inflamed pulp) is the gold standard for traumatic exposures in immature teeth to allow continued root development. INCORRECT: A - Direct capping is less successful than partial pulpotomy in trauma; C - Full pulpotomy is more invasive than necessary; D - Pulpectomy stops root development and should be avoided if the pulp is vital. CLINICAL PEARL: Cvek pulpotomy has a success rate of over 95% in traumatic exposures, regardless of the size of the exposure, if treated within a reasonable timeframe. REFERENCE: Cvek 1978",
+    "clinicalPearl": "Partial (Cvek) pulpotomy is the treatment of choice for traumatic pulp exposures in immature teeth to preserve pulp vitality for apexogenesis.",
+    "reference": "Cvek 1978 (Journal of Endodontics)"
+  },
+  {
+    "question": "A 35-year-old male presents with severe, spontaneous pain in tooth 16. The pain lingers for 5 minutes after cold testing. Percussion is positive. A CBCT shows a periapical radiolucency on the MB root and a separate, distinct radiolucency in the furcation area. The tooth has a deep mesial composite but no periodontal pockets. What is the most accurate AAE diagnosis?",
+    "options": [
+      "Symptomatic Irreversible Pulpitis; Symptomatic Apical Periodontitis",
+      "Symptomatic Irreversible Pulpitis; Acute Apical Abscess",
+      "Pulp Necrosis; Symptomatic Apical Periodontitis",
+      "Pulp Necrosis; Chronic Apical Abscess"
+    ],
+    "correctAnswer": 0,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 3,
+    "explanation": "CORRECT: Lingering pain to cold defines Irreversible Pulpitis; pain to percussion defines Symptomatic Apical Periodontitis. A radiolucency on CBCT does not automatically mean necrosis. INCORRECT: B - Abscess requires swelling or pus; C - Lingering cold response means the pulp is still vital; D - Chronic abscess requires a sinus tract. CLINICAL PEARL: CBCT can detect periapical lesions even while the pulp is still in a state of irreversible pulpitis (not yet fully necrotic). REFERENCE: AAE Diagnostic Terminology 2009",
+    "clinicalPearl": "The presence of a radiolucency on CBCT does not always signify pulp necrosis; it can be present in cases of symptomatic irreversible pulpitis.",
+    "reference": "AAE Diagnostic Terminology 2009"
+  },
+  {
+    "question": "A 10-year-old child presents 6 hours after tooth 11 was avulsed. The tooth was stored in a dry napkin for 2 hours, then moved to cold milk for the last 4 hours. The apex is closed. According to IADT 2020 guidelines, which management offers the best balance for this tooth's long-term prognosis?",
+    "options": [
+      "Replant immediately, splint for 2 weeks, and start RCT in 2 days",
+      "Soak in fluoride for 20 minutes, replant, splint for 4 weeks, and RCT",
+      "Perform extraoral RCT, soak in Emdogain, replant, and splint for 2 weeks",
+      "Replant immediately without treatment, splint for 2 weeks, and monitor"
+    ],
+    "correctAnswer": 1,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 3,
+    "explanation": "CORRECT: For a closed apex tooth with >60 min dry time (or equivalent), the PDL is necrotic. IADT recommends delayed replantation: remove PDL, soak in 2% NaF, replant, and splint for 4 weeks. INCORRECT: A - 2 weeks splinting is for viable PDL; C - Emdogain is for viable PDL; D - Monitoring is not appropriate for a mature tooth with necrotic PDL. CLINICAL PEARL: In late replantation (>60 min dry time), the goal is to slow down osseous replacement resorption by using fluoride to treat the root surface. REFERENCE: IADT 2020 Guidelines",
+    "clinicalPearl": "Delayed replantation of avulsed teeth with necrotic PDL (over 60 minutes dry time) requires a 4-week splint and pre-treatment of the root with fluoride.",
+    "reference": "IADT 2020 Guidelines (Dental Traumatology)"
+  },
+  {
+    "question": "During the irrigation of the palatal canal of tooth 16 with 5.25% NaOCl, the patient reports a sudden, sharp, burning sensation. Within minutes, significant swelling and ecchymosis develop. After stopping the procedure and irrigating with saline, what is the most appropriate pharmacological management?",
+    "options": [
+      "Immediate injection of 100mg Hydrocortisone and starting Amoxicillin",
+      "Prescribing Ibuprofen 600mg and applying warm compresses immediately",
+      "Prescribing analgesics, prophylactic antibiotics, and cold compresses",
+      "Prescribing 0.12% Chlorhexidine rinses and immediate surgical drainage"
+    ],
+    "correctAnswer": 2,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 3,
+    "explanation": "CORRECT: NaOCl accidents require immediate saline irrigation, analgesics, and cold compresses (for the first 24h, then warm), plus antibiotics to prevent secondary infection. INCORRECT: A - Steroids are not standard first-line; B - Warm compresses should only be used after 24 hours; D - Surgical drainage is rarely indicated for chemical burns. CLINICAL PEARL: Cold compresses in the first 24 hours help limit the spread of the reaction and reduce edema. REFERENCE: Kleier et al. 2008",
+    "clinicalPearl": "In a Sodium Hypochlorite accident, apply cold compresses for the first 24 hours to reduce swelling, then switch to warm compresses to improve circulation.",
+    "reference": "Kleier et al. 2008 (Journal of Endodontics)"
+  },
+  {
+    "question": "A 45-year-old male presents with tooth 36 showing a Grade II furcation defect, an 8mm pocket on the buccal, and a non-vital pulp. There is generalized moderate chronic periodontitis. This is diagnosed as a 'True Combined' endo-perio lesion. What is the most evidence-based treatment sequence?",
+    "options": [
+      "Perform periodontal surgery first, followed by root canal treatment 3 months later",
+      "Perform root canal treatment first, followed by periodontal therapy 2-3 months later",
+      "Perform root canal treatment and periodontal scaling/root planing in the same visit",
+      "Extract the tooth immediately due to the poor prognosis of combined lesions"
+    ],
+    "correctAnswer": 1,
+    "category": "Endo-Perio Lesions",
+    "tier": 3,
+    "explanation": "CORRECT: In combined lesions, the endodontic component should be treated first and allowed to heal for 2-3 months before reassessing the need for periodontal intervention. INCORRECT: A - Periodontal healing is compromised if the endodontic infection remains; C - SRP during the active endodontic phase can lead to further loss of attachment; D - While prognosis is guarded, it is not hopeless if the endo component is primary. CLINICAL PEARL: Treating the endodontic component first allows for the resolution of the 'endo' part of the bone loss, clarifying the true periodontal status. REFERENCE: Rotstein and Simon 2004",
+    "clinicalPearl": "In true combined lesions, endodontic treatment must precede periodontal therapy to allow the inflammatory component of the pulp to resolve.",
+    "reference": "Rotstein and Simon 2004 (Journal of Periodontology)"
+  },
+  {
+    "question": "A 12-year-old patient presents with tooth 11 avulsed 2 hours ago. The tooth was kept dry. It is replanted, splinted, and RCT is initiated. Two years later, the tooth is in infra-occlusion (2mm) and shows replacement resorption (ankylosis) on the radiograph. The patient has not reached skeletal maturity. What is the most appropriate management according to IADT 2020?",
+    "options": [
+      "Repeat the root canal treatment with Calcium Hydroxide",
+      "Perform decoronation to preserve the alveolar ridge height",
+      "Surgical luxation to break the ankylosis and reposition",
+      "Immediate extraction and placement of an orthodontic bridge"
+    ],
+    "correctAnswer": 1,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 4,
+    "explanation": "CORRECT: For an ankylosed tooth in a growing child with >1mm infra-occlusion, decoronation is recommended to preserve the alveolar bone for future implants. INCORRECT: A - RCT does not stop replacement resorption; C - Surgical luxation usually accelerates the resorption process; D - Extraction leads to ridge collapse, whereas decoronation maintains it. CLINICAL PEARL: Decoronation involves removing the crown and the root filling while leaving the root to be replaced by bone, preserving the ridge. REFERENCE: IADT 2020 Guidelines",
+    "clinicalPearl": "Decoronation is the treatment of choice for ankylosed teeth in growing patients to maintain the alveolar ridge height and width.",
+    "reference": "IADT 2020 Guidelines (Dental Traumatology)"
+  },
+  {
+    "question": "A 35-year-old male with uncontrolled Type 2 Diabetes (HbA1c 9.5) presents with a persistent periapical lesion on tooth 46. The tooth was retreated 1 year ago by a specialist. CBCT shows a large, well-defined lesion and a suspected missed canal in the distal root. Based on the Toronto Study and systemic evidence, which factor most heavily influences the poor healing response in this patient?",
+    "options": [
+      "The presence of a missed canal in the distal root",
+      "The patient's uncontrolled diabetic state (high HbA1c)",
+      "The fact that the tooth was already retreated once",
+      "The size of the pre-operative periapical radiolucency"
+    ],
+    "correctAnswer": 1,
+    "category": "Prognosis & Evidence-Based Outcomes",
+    "tier": 4,
+    "explanation": "CORRECT: Recent evidence and the Toronto Study suggest that uncontrolled diabetes (HbA1c > 7) significantly reduces the success rate of endodontic treatment and retreatment. INCORRECT: A - While a missed canal is a factor, the systemic environment in diabetes impairs healing even if the canal is found; C - Retreatment has high success if factors are controlled; D - Size of lesion matters, but systemic health is a major biological modifier. CLINICAL PEARL: Patients with uncontrolled diabetes have a significantly higher risk of persistent apical periodontitis and tooth loss after endodontic treatment. REFERENCE: Fouad and Burleson 2003",
+    "clinicalPearl": "Uncontrolled diabetes (HbA1c > 7.0) is an independent risk factor for reduced endodontic success and impaired periapical healing.",
+    "reference": "Fouad and Burleson 2003 (Journal of the American Dental Association)"
+  },
+  {
+    "question": "A 22-year-old male presents with tooth 12 showing a deep palatal pit. A small-field CBCT is performed. The sagittal view reveals an enamel-lined structure extending from the crown, staying within the root, and terminating as a separate 'foramen' into the periodontal ligament space, independent of the main root canal. According to Oehlers' classification, what is the diagnosis and the most appropriate initial management?",
+    "options": [
+      "Type II invagination; nonsurgical root canal treatment of both spaces.",
+      "Type IIIa invagination; nonsurgical treatment of the invagination only.",
+      "Type IIIb invagination; surgical resection of the invaginated portion.",
+      "Type I invagination; simple resin restoration of the palatal pit entry."
+    ],
+    "correctAnswer": 1,
+    "category": "CBCT Interpretation",
+    "tier": 3,
+    "explanation": "CORRECT: Type IIIa invagination involves an enamel-lined pathway that communicates laterally with the periodontal ligament without involving the pulp; management focuses on cleaning and obturating the invagination itself to prevent or treat periradicular pathosis. INCORRECT: A - Type II invagination ends in a blind sac within the root and does not communicate with the PDL; B - Type IIIb communicates through the apical foramen, not laterally; C - Surgery is not the first line of treatment for Type IIIa lesions; D - Type I is limited to the crown and does not extend beyond the CEJ. CLINICAL PEARL: In Oehlers Type IIIa dens invaginatus, the pulp often remains vital, so endodontic treatment should be confined to the invaginated tract alone to preserve pulp vitality. REFERENCE: Oehlers FA (1957)",
+    "clinicalPearl": "In Oehlers Type IIIa dens invaginatus, the pulp often remains vital; treatment should focus on the invagination itself to preserve the main pulp system.",
+    "reference": "Oehlers FA (1957)"
+  },
+  {
+    "question": "A 45-year-old female reports vague pressure in the lower right quadrant. A periapical radiograph shows a well-defined 5mm radiolucency near the apex of tooth 45. The tooth responds normally to cold and electric pulp testing. A CBCT axial slice at the apical third shows the radiolucency is continuous with the mental foramen and is located buccal to the root apex. What is the most appropriate next step?",
+    "options": [
+      "Initiate nonsurgical root canal treatment for tooth 45.",
+      "Monitor the tooth with a follow-up radiograph in six months.",
+      "Perform an exploratory surgery to biopsy the suspicious lesion.",
+      "Refer the patient to a neurologist for atypical facial pain."
+    ],
+    "correctAnswer": 1,
+    "category": "CBCT Interpretation",
+    "tier": 2,
+    "explanation": "CORRECT: Normal pulp responses and CBCT confirmation that the radiolucency is the mental foramen (anatomical) justify monitoring rather than intervention. INCORRECT: A - RCT is contraindicated for vital teeth with anatomical variations; C - Biopsy is unnecessary for a clearly identified anatomical structure; D - The pain is described as vague pressure, not neurologic, and the finding is anatomical. CLINICAL PEARL: Always correlate vitality tests with radiographic findings; the mental foramen can mimic apical periodontitis but will typically shift relative to the apex in different angulations. REFERENCE: AAE/AAOMR Joint Position Statement on CBCT (2015)",
+    "clinicalPearl": "The mental foramen can often be misinterpreted as apical pathology; anatomical confirmation via CBCT or the SLOB rule is mandatory before initiating RCT on vital teeth.",
+    "reference": "AAE/AAOMR Joint Position Statement on CBCT (2015)"
+  },
+  {
+    "question": "A 34-year-old male presents with sharp, localized pain in tooth 46 when drinking cold water, which disappears immediately upon removal of the stimulus. Clinical examination reveals a deep occlusal pulp stone visible on the bite-wing radiograph. The tooth is not tender to percussion or palpation. What is the most likely AAE pulp and periapical diagnosis?",
+    "options": [
+      "Symptomatic irreversible pulpitis; symptomatic apical periodontitis.",
+      "Reversible pulpitis; normal apical tissues.",
+      "Asymptomatic irreversible pulpitis; normal apical tissues.",
+      "Pulp necrosis; asymptomatic apical periodontitis."
+    ],
+    "correctAnswer": 1,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 2,
+    "explanation": "CORRECT: Pain that does not linger after the stimulus is removed and lack of percussion sensitivity define reversible pulpitis and normal apical tissues. INCORRECT: A - Irreversible pulpitis requires lingering pain; C - Asymptomatic irreversible pulpitis is diagnosed when the pulp is vital but exposed/inflamed without symptoms; D - Pulp necrosis would result in a negative response to cold. CLINICAL PEARL: Pulp stones are common findings and do not, by themselves, change the diagnostic category of the pulp, though they may complicate future access. REFERENCE: AAE Diagnostic Terminology (2009)",
+    "clinicalPearl": "Reversible pulpitis is characterized by a non-lingering response to cold; the presence of a pulp stone is a secondary finding that does not dictate the diagnosis.",
+    "reference": "AAE Diagnostic Terminology (2009)"
+  },
+  {
+    "question": "A 28-year-old female presents with a chief complaint of a 'dull ache' in her maxillary left quadrant that increases during her morning jog. Tooth 26 shows a mild, delayed response to cold and is slightly tender to percussion. Clinical examination shows no decay, but the patient reports a recent history of a severe upper respiratory tract infection. What is the most appropriate management?",
+    "options": [
+      "Perform a pulpectomy on tooth 26 to relieve the pressure.",
+      "Prescribe 500mg Amoxicillin three times daily for seven days.",
+      "Refer the patient to a physician to evaluate for maxillary sinusitis.",
+      "Adjust the occlusion of tooth 26 to reduce percussion sensitivity."
+    ],
+    "correctAnswer": 2,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 3,
+    "explanation": "CORRECT: Pain exacerbated by physical activity (jogging) and a history of respiratory infection strongly suggest maxillary sinusitis, which can mimic endodontic pain. INCORRECT: A - Pulpectomy is not indicated for a vital tooth where the cause is extra-dental; B - Antibiotics are not the first line of management for viral sinusitis and should be managed by a physician; D - Occlusal adjustment will not resolve pain caused by sinus inflammation. CLINICAL PEARL: Sinusitis-induced dental pain often involves multiple teeth in the quadrant and is uniquely characterized by increased pain when the patient moves their head or exercises. REFERENCE: AAE Differential Diagnosis of Orofacial Pain",
+    "clinicalPearl": "Pain that increases with physical movement like jogging or jumping is a classic hallmark of maxillary sinusitis mimicking endodontic disease.",
+    "reference": "AAE Differential Diagnosis of Orofacial Pain"
+  },
+  {
+    "question": "A 9-year-old child presents with an alveolar fracture of the mandibular anterior segment involving teeth 31 and 41 after a fall. The segment is displaced lingually and is mobile. Radiographs confirm the fracture line involves the alveolar process. According to the IADT 2020 guidelines, what is the management of choice?",
+    "options": [
+      "Rigid splinting of the involved teeth for 8 weeks.",
+      "Flexible splinting of the involved teeth for 2 weeks.",
+      "Repositioning and flexible splinting for 4 weeks.",
+      "Extraction of the teeth within the fractured segment."
+    ],
+    "correctAnswer": 2,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 4,
+    "explanation": "CORRECT: Alveolar fractures require repositioning of the segment and splinting for 4 weeks to allow for bone healing. INCORRECT: A - 8 weeks is excessive and can lead to ankylosis; B - 2 weeks is sufficient for PDL but not for bone healing; D - Every effort should be made to save the segment and the teeth. CLINICAL PEARL: Alveolar fractures differ from tooth luxations because they require longer splinting (4 weeks) to ensure the stability of the fractured bone segment. REFERENCE: IADT 2020 Guidelines",
+    "clinicalPearl": "Unlike simple luxation injuries, alveolar fractures involving the bone segment require a 4-week splinting period for stable osteogenic healing.",
+    "reference": "IADT 2020 Guidelines"
+  },
+  {
+    "question": "The use of a 'dual-rinse' concept involving a mixture of Sodium Hypochlorite and Etidronic acid (HEDP) has been proposed to simplify irrigation. What is the primary advantage of this mixture compared to the sequential use of NaOCl and EDTA?",
+    "options": [
+      "HEDP increases the tissue-dissolving capacity of NaOCl significantly.",
+      "HEDP allows for continuous smear layer removal during instrumentation.",
+      "The mixture eliminates the need for any final saline or water rinse.",
+      "HEDP provides a stronger antibacterial effect than 17% EDTA rinses."
+    ],
+    "correctAnswer": 1,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 1,
+    "explanation": "CORRECT: HEDP is a weak chelator that can be mixed with NaOCl without reducing its proteolytic activity, allowing for simultaneous cleaning and smear layer prevention. INCORRECT: A - HEDP does not increase NaOCl's activity; it just doesn't inhibit it like EDTA does; C - Final rinses are still recommended to remove debris; D - HEDP itself is not primarily an antibacterial agent. CLINICAL PEARL: Mixing EDTA and NaOCl results in a loss of available chlorine; HEDP (Etidronic acid) is the only chelator that can be combined with NaOCl in a single solution. REFERENCE: Zehnder M (2005)",
+    "clinicalPearl": "Etidronic acid (HEDP) is unique because it can be mixed with NaOCl without inactivating the chlorine, allowing for continuous smear layer removal during cleaning and shaping.",
+    "reference": "Zehnder M (2005)"
+  },
+  {
+    "question": "A clinician is obturating a maxillary molar with a premixed bioceramic sealer using the hydraulic condensation (single-cone) technique. Which of the following is essential for the sealer to achieve its optimal physical properties and set correctly?",
+    "options": [
+      "The canal must be completely desiccated with 95% ethanol.",
+      "A high-heat plugger must be used to sear the master cone.",
+      "Residual moisture must be present within the dentinal tubules.",
+      "The sealer must be mixed with a catalyst liquid before use."
+    ],
+    "correctAnswer": 2,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 2,
+    "explanation": "CORRECT: Bioceramic sealers are hydraulic; they require the presence of water (moisture in the tubules) to initiate the setting reaction. INCORRECT: A - Desiccation prevents the setting of bioceramics; B - Single-cone technique with BC sealer is typically done cold; D - Premixed sealers do not require manual mixing. CLINICAL PEARL: Unlike resin sealers, bioceramics benefit from a 'moist' but not 'wet' canal; do not over-dry the canal with alcohol or excessive paper points. REFERENCE: AAE Position Statement on Bioceramics",
+    "clinicalPearl": "Bioceramic sealers are hydraulic; they require moisture from the dentinal tubules to set. Avoid over-drying the canal with alcohol before obturation.",
+    "reference": "AAE Position Statement on Bioceramics"
+  },
+  {
+    "question": "During the instrumentation of the mesio-buccal canal of tooth 37, the clinician suspects a stripping perforation on the inner (furcal) aspect of the root curvature. What is the most appropriate diagnostic method and immediate management?",
+    "options": [
+      "Take a periapical radiograph; obturate the canal with warm gutta-percha.",
+      "Use an apex locator; repair the site immediately with an epoxy resin sealer.",
+      "Perform a CBCT; repair the perforation with a bioceramic material (MTA).",
+      "Place a calcium hydroxide medicament; extract the tooth if pain persists."
+    ],
+    "correctAnswer": 2,
+    "category": "Endodontic Mishaps",
+    "tier": 3,
+    "explanation": "CORRECT: CBCT is the most accurate way to visualize the extent of a strip perforation, and MTA or a bioceramic is the material of choice for repair due to its biocompatibility and sealing ability in the presence of moisture. INCORRECT: A - Warm GP will extrude through the perforation; B - Epoxy resin is not suitable for perforation repair; D - Extraction is premature without attempting a repair. CLINICAL PEARL: Strip perforations occur on the 'danger zone' (furcal aspect) of curved roots; bioceramic repair should be performed as soon as possible to prevent periodontal breakdown. REFERENCE: Seltzer S (1970)",
+    "clinicalPearl": "Strip perforations in the 'danger zone' of mandibular molars should be repaired with bioceramics (like MTA) immediately to prevent irreversible periodontal attachment loss.",
+    "reference": "Seltzer S (1970)"
+  },
+  {
+    "question": "A size 20/.04 NiTi rotary file separates in the apical third of the mesio-lingual canal of tooth 46. The fragment is 3mm long and is located beyond the curvature. The clinician can see the top of the fragment under the microscope but cannot bypass it with a size 10 K-file. What is the most appropriate management strategy?",
+    "options": [
+      "Use a high-speed diamond bur to trough around the fragment until it is loose.",
+      "Prepare and obturate the canal to the level of the fragment and monitor.",
+      "Aggressively use ultrasonic tips to vibrate the fragment for 10 minutes.",
+      "Perform an immediate apicoectomy to remove the file and the root tip."
+    ],
+    "correctAnswer": 1,
+    "category": "Endodontic Mishaps",
+    "tier": 2,
+    "explanation": "CORRECT: If a fragment cannot be safely bypassed or removed without excessive dentin removal (especially beyond a curvature), the best approach is to clean and obturate to the fragment's level and monitor. INCORRECT: A - High-speed burs are not used for fragment removal and will cause perforation; C - 10 minutes of ultrasonics in the apical third beyond a curvature carries a high risk of perforation; D - Surgery is a secondary option if healing does not occur. CLINICAL PEARL: The prognosis of a separated instrument depends more on the presence of pre-operative infection than the file itself; do not sacrifice the root's structural integrity to remove it. REFERENCE: Madarati AA et al. (2013)",
+    "clinicalPearl": "Beyond a root curvature, the risk of perforation during file removal attempts often outweighs the benefits; obturating to the fragment level is often the safest evidence-based choice.",
+    "reference": "Madarati AA et al. (2013)"
+  },
+  {
+    "question": "A 52-year-old patient presents with tooth 36 showing a 9mm probing depth on the mid-buccal aspect. The tooth is non-vital to cold. Radiographs show a radiolucency extending from the furcation to the apex. After performing root canal treatment, the pocket depth reduces to 3mm within 3 months. What was the most likely diagnosis?",
+    "options": [
+      "Primary periodontal lesion with secondary endodontic involvement.",
+      "Primary endodontic lesion with secondary periodontal involvement.",
+      "True combined endodontic-periodontal lesion.",
+      "Isolated periodontal abscess unrelated to the pulp."
+    ],
+    "correctAnswer": 1,
+    "category": "Endo-Perio Lesions",
+    "tier": 3,
+    "explanation": "CORRECT: A primary endodontic lesion can manifest as a deep periodontal pocket (pseudo-pocket) that resolves completely following successful RCT. INCORRECT: A - Primary periodontal lesions do not resolve purely with RCT; C - True combined lesions require both RCT and periodontal therapy for success; D - Periodontal abscesses do not cause pulp necrosis. CLINICAL PEARL: If a deep, narrow pocket is associated with a non-vital tooth and resolves after RCT, the origin was almost certainly endodontic. REFERENCE: Simon JHS (1972)",
+    "clinicalPearl": "A deep, narrow periodontal pocket that resolves completely after root canal treatment indicates a primary endodontic lesion mimicking periodontal disease.",
+    "reference": "Simon JHS (1972)"
+  },
+  {
+    "question": "A patient presents with a localized Grade II furcation involvement on tooth 46. The pulp is vital. There is evidence of generalized horizontal bone loss across the entire arch. According to the Simon classification, how is this case categorized?",
+    "options": [
+      "Primary endodontic lesion.",
+      "Primary periodontal lesion.",
+      "True combined lesion.",
+      "Concomitant endo-perio lesion."
+    ],
+    "correctAnswer": 1,
+    "category": "Endo-Perio Lesions",
+    "tier": 2,
+    "explanation": "CORRECT: A vital pulp in the presence of generalized periodontal disease and localized bone loss indicates the lesion is purely of periodontal origin. INCORRECT: A - Endodontic lesions require a non-vital pulp; C - True combined requires both independent diseases to merge; D - Concomitant means both exist but have not merged. CLINICAL PEARL: The first step in evaluating an endo-perio lesion is always a pulp vitality test; a vital pulp excludes a primary endodontic origin. REFERENCE: Simon JHS (1972)",
+    "clinicalPearl": "Pulp vitality is the 'litmus test' for endo-perio lesions; a vital response almost always confirms the lesion is primary periodontal in origin.",
+    "reference": "Simon JHS (1972)"
+  },
+  {
+    "question": "A clinician is treating a mandibular first molar (tooth 36). Upon examining the lingual aspect of the distal root, a third root (Radix Entomolaris) is identified. Where is the orifice for this canal usually located in relation to the main distal canal?",
+    "options": [
+      "Mesio-buccal to the main distal orifice.",
+      "Disto-lingual to the main distal orifice.",
+      "Directly buccal to the main distal orifice.",
+      "Mesio-lingual to the main distal orifice."
+    ],
+    "correctAnswer": 1,
+    "category": "Root Canal Morphology & Complex Anatomy",
+    "tier": 2,
+    "explanation": "CORRECT: Radix Entomolaris is an extra root located disto-lingually in mandibular molars; its orifice is found disto-lingual to the main distal canal. INCORRECT: A - Mesio-buccal would be toward the mesial root; B - Disto-lingual is the correct anatomical position; C - Buccal is the location of Radix Paramolaris. CLINICAL PEARL: To find a Radix Entomolaris, the access cavity must be extended more toward the disto-lingual aspect than a standard trapezoidal access. REFERENCE: De Moor RJ et al. (2004)",
+    "clinicalPearl": "Radix Entomolaris is an extra disto-lingual root; finding its orifice requires extending the access cavity into the disto-lingual 'corner' of the tooth.",
+    "reference": "De Moor RJ et al. (2004)"
+  },
+  {
+    "question": "A 25-year-old female presents with a small, 1mm carious pulp exposure on tooth 37. The tooth has no history of spontaneous pain and responds normally to cold. The clinician decides to perform a partial pulpotomy (Cvek technique). What is the most critical factor for the success of this vital pulp therapy in a mature tooth?",
+    "options": [
+      "Using a high-speed diamond bur with water to remove 2mm of pulp.",
+      "The use of formocresol to fix the remaining pulp tissue.",
+      "Placing a thick layer of Zinc Oxide Eugenol over the exposure.",
+      "The age of the patient being under 20 years old."
+    ],
+    "correctAnswer": 0,
+    "category": "Vital Pulp Therapy",
+    "tier": 3,
+    "explanation": "CORRECT: The removal of the most superficial, inflamed layer of the pulp using a sterile, high-speed diamond bur with copious irrigation is essential to reach healthy tissue. INCORRECT: B - Formocresol is toxic and not used in modern vital pulp therapy; C - ZOE is less bioactive than bioceramics/MTA; D - Recent studies show high success in mature teeth, not just young ones. CLINICAL PEARL: Cvek pulpotomies are highly successful even in mature teeth, provided the pulp is not chronically inflamed and a biocompatible seal is used. REFERENCE: Aguilar P & Linsuwanont P (2011)",
+    "clinicalPearl": "The 'Cvek' technique’s success hinges on removing the superficial 2mm of inflamed pulp with a high-speed bur to reach healthy, vascularized tissue.",
+    "reference": "Aguilar P & Linsuwanont P (2011)"
+  },
+  {
+    "question": "During a Regenerative Endodontic Procedure (REP) for an immature necrotic tooth, the clinician induces bleeding into the canal from the periapical tissues. What is the primary biological purpose of the resulting blood clot in this procedure?",
+    "options": [
+      "To provide a physical barrier to prevent GP extrusion.",
+      "To act as a scaffold for stem cells and growth factors.",
+      "To provide a source of red blood cells for oxygenation.",
+      "To neutralize any remaining Sodium Hypochlorite in the canal."
+    ],
+    "correctAnswer": 1,
+    "category": "Regenerative Endodontics",
+    "tier": 3,
+    "explanation": "CORRECT: The blood clot acts as a fibrin scaffold that supports the migration and differentiation of Stem Cells from the Apical Papilla (SCAP). INCORRECT: A - The clot is not a mechanical barrier for obturation; C - Oxygenation is not the primary role; D - NaOCl should be neutralized by EDTA before the clot forms. CLINICAL PEARL: The three pillars of tissue engineering in REP are: stem cells (from apical papilla), scaffold (the blood clot), and signaling molecules (growth factors from dentin). REFERENCE: AAE Clinical Considerations for Regenerative Endodontics",
+    "clinicalPearl": "In regenerative endodontics, the blood clot provides the essential 'scaffold' required for stem cell migration and subsequent tissue growth.",
+    "reference": "AAE Clinical Considerations for Regenerative Endodontics"
+  },
+  {
+    "question": "A 19-year-old male presents with a radiopacity in the canal space of tooth 21. Radiographs show a localized enlargement of the root canal with a 'ballooned-out' appearance. The tooth is vital. A CBCT confirms the lesion is confined to the canal space and has not perforated the root. What is the diagnosis and management?",
+    "options": [
+      "Internal inflammatory resorption; immediate root canal treatment.",
+      "Replacement resorption; immediate surgical root-end resection.",
+      "External cervical resorption; external repair with composite.",
+      "Internal replacement resorption; monitoring until necrosis occurs."
+    ],
+    "correctAnswer": 0,
+    "category": "Resorption",
+    "tier": 2,
+    "explanation": "CORRECT: Internal resorption requires vital pulp tissue; once the diagnosis is made, immediate RCT is needed to remove the blood supply to the resorbing cells. INCORRECT: B - Replacement resorption is external and involves ankylosis; C - External cervical resorption is not confined to the canal; D - Monitoring will lead to root perforation. CLINICAL PEARL: Internal resorption is a 'silent' process that only stops when the pulp becomes necrotic or is surgically removed via RCT. REFERENCE: Patel S et al. (2010)",
+    "clinicalPearl": "Internal resorption is pulp-driven; immediate root canal treatment is mandatory to stop the progression and prevent root perforation.",
+    "reference": "Patel S et al. (2010)"
+  },
+  {
+    "question": "A clinician is retreating tooth 46, which has a failing RCT and a 5mm-long resin-bonded fiber post in the distal root. Which of the following is the safest and most efficient way to remove the fiber post?",
+    "options": [
+      "Use a large Gates-Glidden drill at high speed to melt the post.",
+      "Use ultrasonic tips to trough around the post under magnification.",
+      "Apply chloroform to the post for 5 minutes to soften the resin.",
+      "Grasp the post with Peet’s forceps and pull with a vertical force."
+    ],
+    "correctAnswer": 1,
+    "category": "Nonsurgical Retreatment",
+    "tier": 4,
+    "explanation": "CORRECT: Fiber posts do not vibrate out like metal posts; they must be carefully troughed and removed using ultrasonics and specific drills (like the Munce Discovery Bur) under a microscope. INCORRECT: A - Gates-Glidden drills will likely deviate and perforate the root; C - Chloroform does not dissolve the cross-linked resin of a post; D - Fiber posts are bonded and will break rather than pull out. CLINICAL PEARL: Removing fiber posts requires high magnification to distinguish the post from the surrounding dentin to prevent lateral perforation. REFERENCE: Abbott PV (2002)",
+    "clinicalPearl": "Fiber posts must be removed by internal troughing under a microscope; they cannot be 'vibrated' loose like traditional metal posts.",
+    "reference": "Abbott PV (2002)"
+  },
+  {
+    "question": "A 48-year-old male presents with discomfort in tooth 36. A CBCT scan is taken. In the axial view at the cervical level, a clear radiolucent line is seen extending from the mesial marginal ridge, across the pulpal floor, and involving both the mesial and distal furcation areas. What is the most likely diagnosis?",
+    "options": [
+      "Cracked tooth.",
+      "Split tooth.",
+      "Cusp fracture.",
+      "Vertical root fracture."
+    ],
+    "correctAnswer": 1,
+    "category": "Cracked Tooth Syndrome",
+    "tier": 2,
+    "explanation": "CORRECT: A split tooth is the terminal evolution of a cracked tooth, characterized by a crack that extends through both marginal ridges and across the floor, separating the tooth into two segments. INCORRECT: A - A cracked tooth is not yet fully separated; C - A cusp fracture does not involve the pulpal floor; D - VRF usually starts on the root and is often associated with posts. CLINICAL PEARL: A crack that connects two marginal ridges across the pulpal floor usually indicates a 'split tooth' and a hopeless prognosis. REFERENCE: AAE Cracked Tooth Consensus (2008)",
+    "clinicalPearl": "A split tooth involves a crack that has propagated through both marginal ridges and the floor; it is clinically distinguished by separable segments and a hopeless prognosis.",
+    "reference": "AAE Cracked Tooth Consensus (2008)"
+  },
+  {
+    "question": "During endodontic microsurgery on the mesio-buccal root of tooth 16, the clinician must manage the isthmus area. According to modern surgical principles, which of the following is true regarding isthmus management?",
+    "options": [
+      "The isthmus should be ignored if the MB1 and MB2 are well-obturated.",
+      "A 3mm deep preparation must be made along the entire isthmus.",
+      "Isthmus preparation should only be done if a sinus tract is present.",
+      "The isthmus area should be lightly touched with a round bur only."
+    ],
+    "correctAnswer": 1,
+    "category": "Surgical Endodontics",
+    "tier": 3,
+    "explanation": "CORRECT: Any root with two canals (like the MB root of a maxillary molar) has a nearly 100% chance of an isthmus; it must be prepared 3mm deep and obturated to ensure success. INCORRECT: A - Missed isthmus is a leading cause of surgical failure; C - Clinical symptoms don't change the need for cleaning the isthmus; D - Round burs cannot achieve the necessary 3mm depth or precision. CLINICAL PEARL: The isthmus is a 'reservoir' for bacteria; in microsurgery, the '3mm rule' (resection, prep, and fill) must include the isthmus between canals. REFERENCE: Kim S & Kratchman S (2006)",
+    "clinicalPearl": "In endodontic microsurgery, the isthmus between two canals must always be prepared 3mm deep and filled; it is a primary site for persistent infection.",
+    "reference": "Kim S & Kratchman S (2006)"
+  },
+  {
+    "question": "According to the Hydrodynamic Theory of dentin sensitivity, what is the primary mechanism by which a patient perceives sharp pain when a stimulus is applied to exposed dentin?",
+    "options": [
+      "Direct stimulation of A-delta fibers by the cold stimulus.",
+      "Release of Neuropeptide Y from the pulp into the tubules.",
+      "Fluid movement in the tubules stimulating pulpal mechanoreceptors.",
+      "Activation of C-fibers due to changes in intrapulpal pressure."
+    ],
+    "correctAnswer": 2,
+    "category": "Pulp Biology & Pulp Testing",
+    "tier": 1,
+    "explanation": "CORRECT: Brännström's Hydrodynamic Theory states that stimuli cause fluid movement in dentinal tubules, which deforms mechanoreceptors on A-delta fibers. INCORRECT: A - Direct stimulation is not the primary mechanism; B - Neuropeptides are involved in inflammation but not the initial hydrodynamic shift; D - C-fibers respond to heat and tissue damage, not fast fluid shifts. CLINICAL PEARL: A-delta fibers are responsible for the 'sharp, fast' pain of dentin hypersensitivity, while C-fibers mediate 'dull, throbbing' inflammatory pain. REFERENCE: Brännström M (1963)",
+    "clinicalPearl": "Dentin sensitivity is caused by rapid fluid movement within tubules, which stimulates A-delta mechanoreceptors at the pulp-dentin junction.",
+    "reference": "Brännström M (1963)"
+  },
+  {
+    "question": "A patient with symptomatic irreversible pulpitis in tooth 36 requires an Inferior Alveolar Nerve Block (IANB). The clinician uses 2% Lidocaine with 1:100,000 epinephrine. Which of the following is true regarding the use of buffered lidocaine in this scenario?",
+    "options": [
+      "It significantly increases the depth of anesthesia in inflamed pulps.",
+      "It primarily reduces the pain experienced during the injection.",
+      "It eliminates the need for any supplemental anesthesia techniques.",
+      "It is contraindicated in patients with cardiovascular disease."
+    ],
+    "correctAnswer": 1,
+    "category": "Local Anesthesia in Endodontics",
+    "tier": 2,
+    "explanation": "CORRECT: Buffering lidocaine with sodium bicarbonate primarily reduces the 'sting' of the injection by increasing the pH; its ability to increase success in SIP is still debated. INCORRECT: A - Research has not consistently shown a 'significant' increase in SIP success rates; C - Supplemental techniques (like intraosseous) are still often needed; D - Buffering does not change the cardiovascular status of the drug. CLINICAL PEARL: Buffering lidocaine makes the injection more comfortable for the patient but is not a 'magic bullet' for the 'hot tooth.' REFERENCE: Reader A et al. (2011)",
+    "clinicalPearl": "Buffering local anesthesia with sodium bicarbonate primarily reduces injection pain but does not reliably solve the challenge of the 'hot tooth' during IANB.",
+    "reference": "Reader A et al. (2011)"
+  },
+  {
+    "question": "A patient presents with a localized fluctuant swelling associated with tooth 11, which is non-vital. The patient is febrile (38.5°C) and has limited mouth opening. What is the most appropriate pharmacological management in addition to endodontic drainage?",
+    "options": [
+      "Prescribe 500mg Amoxicillin every 8 hours for 7 days.",
+      "Prescribe 500mg Amoxicillin with 125mg Clavulanate (Augmentin).",
+      "No antibiotics are needed if drainage is successfully established.",
+      "Prescribe 600mg Ibuprofen for pain and monitor the temperature."
+    ],
+    "correctAnswer": 1,
+    "category": "Pharmacology & Intracanal Medicaments",
+    "tier": 1,
+    "explanation": "CORRECT: Systemic involvement (fever and trismus) is a clear indication for systemic antibiotics in conjunction with endodontic treatment. INCORRECT: A - Amoxicillin is effective, but Augmentin is often preferred for broader coverage in spreading infections; C - Fever makes this an exception; D - Analgesics alone are insufficient for a spreading infection. CLINICAL PEARL: Antibiotics are not for 'pain' or 'localized swelling'; they are strictly for 'spreading infections' (cellulitis, lymphadenopathy, fever). REFERENCE: AAE Position Statement on Antibiotics",
+    "clinicalPearl": "Systemic antibiotics are only indicated in endodontics when there is evidence of spreading infection, such as fever, trismus, or malaise.",
+    "reference": "AAE Position Statement on Antibiotics"
+  },
+  {
+    "question": "A 28-year-old female who is 24 weeks pregnant presents with severe spontaneous pain in tooth 26. Clinical examination reveals a deep distal carious lesion. What is the most appropriate approach for management?",
+    "options": [
+      "Avoid all radiographs and delay treatment until after delivery.",
+      "Take necessary radiographs with a lead apron; perform a pulpectomy.",
+      "Prescribe opioids for pain relief and delay treatment to the 3rd trimester.",
+      "Perform the procedure without local anesthesia to avoid fetal risk."
+    ],
+    "correctAnswer": 1,
+    "category": "Systemic Considerations (MRONJ, anticoagulants, diabetes)",
+    "tier": 4,
+    "explanation": "CORRECT: The second trimester is the safest time for dental treatment; radiographs with proper shielding are safe, and treating the infection/pain is safer than delaying. INCORRECT: A - Delaying treatment risks a more severe infection; C - Opioids are not first-line and delay is unnecessary; D - Local anesthesia (Lidocaine, Category B) is safe. CLINICAL PEARL: Maternal infection and pain are greater risks to the fetus than dental radiographs or local anesthesia; the second trimester is the optimal 'window' for treatment. REFERENCE: ADA/ACOG Consensus Statement on Oral Health During Pregnancy",
+    "clinicalPearl": "The second trimester is the safest period for endodontic treatment in pregnant patients; do not delay treatment for acute pain or infection.",
+    "reference": "ADA/ACOG Consensus Statement on Oral Health During Pregnancy"
   }
 ]
