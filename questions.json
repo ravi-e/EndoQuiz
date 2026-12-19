@@ -132159,5 +132159,605 @@
     "explanation": "CORRECT: For most dental surgeries, if the INR is within the therapeutic range (2.0-3.5), it is safer to maintain the patient's anticoagulant regimen to avoid thromboembolic events. Local hemostasis (sutures, Gelfoam, etc.) is used to manage bleeding. INCORRECT: A - Bridging is only for very high-risk cases and is managed by a physician, not the dentist; B & D - Discontinuing or reducing anticoagulants in a patient with a prosthetic heart valve carries a significant risk of stroke or valve thrombosis. CLINICAL PEARL: The risk of a life-threatening embolic event from stopping Warfarin far outweighs the risk of a manageable post-operative bleed. REFERENCE: AHA/ACC Guidelines",
     "clinicalPearl": "For endodontic surgery, an INR up to 3.5 is generally acceptable as long as local hemostatic agents are used.",
     "reference": "AHA/ACC Guidelines"
+  },
+  {
+    "question": "Which concentration of Sodium Hypochlorite (NaOCl) is generally recommended as the minimum effective concentration to achieve significant tissue dissolution and antimicrobial action against Enterococcus faecalis in a clinical setting?",
+    "options": [
+      "0.5% Sodium Hypochlorite",
+      "1.0% Sodium Hypochlorite",
+      "2.5% Sodium Hypochlorite",
+      "5.25% Sodium Hypochlorite"
+    ],
+    "correctAnswer": 3,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 1,
+    "explanation": "CORRECT: While lower concentrations (0.5-2.5%) have antimicrobial properties, 5.25% NaOCl is the gold standard for maximizing both rapid tissue dissolution and the effective elimination of resistant biofilms like E. faecalis. INCORRECT: A - 0.5% concentration lacks sufficient tissue dissolution properties for efficient debridement; B - 1.0% is used in some regenerative protocols but is insufficient for standard necrotic cases; C - 2.5% is antimicrobial but takes significantly longer to dissolve organic debris compared to 5.25%. D - 5.25% provides the most efficient balance of properties for traditional root canal therapy. CLINICAL PEARL: Heating 2.5% NaOCl can increase its tissue-dissolving capacity to match that of 5.25% at room temperature. REFERENCE: Haapasalo et al. (2014) - Irrigants in Endodontics.",
+    "clinicalPearl": "Use 5.25% NaOCl when rapid tissue dissolution is required, but handle with extreme care to avoid apical extrusion.",
+    "reference": "Haapasalo et al. 2014"
+  },
+  {
+    "question": "A 55-year-old female with Type II Diabetes (HbA1c 8.2%) presents with tooth 46. The tooth has a crown and is non-responsive to cold/EPT. Probing reveals a narrow 10mm pocket on the mid-buccal surface; all other sites are 3mm. Radiographs show a 'halo' radiolucency surrounding the mesial root and extending into the furcation. What is the most likely diagnosis and prognosis?",
+    "options": [
+      "Vertical Root Fracture; Hopeless prognosis",
+      "Primary Endodontic Lesion; Favorable prognosis",
+      "Primary Periodontal Lesion; Guarded prognosis",
+      "True Combined Lesion; Poor prognosis"
+    ],
+    "correctAnswer": 0,
+    "category": "Endo-Perio Lesions",
+    "tier": 3,
+    "explanation": "CORRECT: The combination of a localized narrow deep pocket, a 'halo' or 'J-shaped' radiolucency, and a non-vital or previously treated tooth is pathognomonic for a Vertical Root Fracture (VRF). In multi-rooted teeth, extraction or root amputation is required. INCORRECT: A - This matches the clinical findings exactly; B - Primary endodontic lesions usually present with more generalized swelling or a sinus tract, not a single narrow deep pocket; C - Primary perio lesions show more generalized bone loss and the tooth usually remains vital; D - Combined lesions involve two separate pathologies meeting, but the localized narrow pocket specifically points to VRF. CLINICAL PEARL: A 'halo' radiolucency in a non-vital tooth with a single deep probing depth is the classic 'clinical triad' for vertical root fracture. REFERENCE: AAE Position Statement on Vertical Root Fractures.",
+    "clinicalPearl": "Always rule out Vertical Root Fracture when a localized deep pocket is found on an otherwise periodontally healthy tooth.",
+    "reference": "AAE Position Statement"
+  },
+  {
+    "question": "A 32-year-old patient presents with an incidental finding on tooth 21. A periapical radiograph shows a well-defined, moth-eaten radiolucency at the mesial cervical margin of the root. The pulp responds normally to cold. Using the SLOB rule, a second radiograph shows the lesion moves in the opposite direction of the tube shift. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Internal Inflammatory Resorption",
+      "Extracanal Invasive Cervical Resorption",
+      "Cervical Dental Caries",
+      "Localized Peripheral Giant Cell Granuloma"
+    ],
+    "correctAnswer": 1,
+    "category": "Resorption (internal, external, cervical — Heithersay classification)",
+    "tier": 3,
+    "explanation": "CORRECT: External Invasive Cervical Resorption (ECR) typically presents in vital teeth. The fact that the lesion 'moves' relative to the canal (SLOB rule/Parallax) indicates it is on the external surface (specifically the buccal surface if it moves opposite to the shift). INCORRECT: A - Internal resorption stays centered within the canal regardless of angulation; B - This is consistent with the vitality and the parallax shift; C - Caries is possible but the 'moth-eaten' appearance and location are more characteristic of ECR; D - This is a soft tissue lesion that may cause bone cupping but not an intraradicular moth-eaten appearance. CLINICAL PEARL: Internal resorption stays 'in' the canal on all radiographs; external resorption 'moves' when the X-ray tube is shifted. REFERENCE: Heithersay (1999).",
+    "clinicalPearl": "The Parallax (SLOB) rule is the most reliable 2D radiographic method to differentiate internal from external resorption.",
+    "reference": "Heithersay 1999"
+  },
+  {
+    "question": "A clinician is evaluating a CBCT (0.08mm voxel size) of tooth 16 to locate a suspected MB2 canal. On which specific CBCT view and at which level is the orifice of the MB2 most consistently identified relative to the MB1 canal?",
+    "options": [
+      "Axial view; 2mm apical to the pulp chamber floor",
+      "Sagittal view; at the mid-root level of the mesial root",
+      "Coronal view; at the level of the furcation",
+      "Axial view; at the level of the canal orifices"
+    ],
+    "correctAnswer": 3,
+    "category": "CBCT Interpretation",
+    "tier": 3,
+    "explanation": "CORRECT: The axial view is the gold standard for identifying root canal anatomy, especially the MB2. It is best seen at the level of the pulp chamber floor where the 'troughing' would occur, usually palatal and slightly mesial to the MB1. INCORRECT: A - 2mm apical is too deep; the orifice starts at the floor; B - Mid-root is too late to find the orifice, though it may show if the canals merge; C - Coronal views are better for seeing the vertical extent but not the relative horizontal positions of orifices; D - This is the standard diagnostic level. CLINICAL PEARL: The MB2 canal is found in over 90% of maxillary first molars; CBCT axial slices are essential for 'mapping' the floor before troughing. REFERENCE: AAE/AAOMR Joint Position Statement on CBCT (2015).",
+    "clinicalPearl": "To find MB2, use the axial CBCT slice at the chamber floor level; look 1-3mm palatal to the MB1 orifice.",
+    "reference": "AAE/AAOMR 2015"
+  },
+  {
+    "question": "Calcium silicate-based (bioceramic) sealers are increasingly used in endodontics. What is the primary mechanism by which these materials achieve a seal and what is a required component for their setting reaction?",
+    "options": [
+      "Chemical bonding to gutta-percha; requires acidic environment",
+      "Formation of hydroxyapatite; requires moisture from dentinal tubules",
+      "Mechanical interlocking through shrinkage; requires a dry canal",
+      "Polymerization of resin monomers; requires light activation"
+    ],
+    "correctAnswer": 1,
+    "category": "Bioceramics & Materials Science",
+    "tier": 1,
+    "explanation": "CORRECT: Bioceramics (like MTA or TotalFill) are hydraulic; they require moisture (from dentin) to set and produce hydroxyapatite, which forms a bioactive bond with the dentin. INCORRECT: A - They do not bond to gutta-percha; they are alkaline; B - Correct; C - They slightly expand upon setting, which improves the seal; they must not have a bone-dry canal; D - Resin sealers (like AH Plus) use polymerization, not bioceramics. CLINICAL PEARL: Do not over-dry the canal when using bioceramic sealers; a slightly moist (not wet) environment is necessary for the setting reaction. REFERENCE: Koch & Brave (2009).",
+    "clinicalPearl": "Bioceramic sealers require moisture to set; avoid using more than 2-3 paper points after irrigation.",
+    "reference": "Koch & Brave 2009"
+  },
+  {
+    "question": "A 10-year-old patient presents with a necrotic tooth 21 following trauma. The apex is wide open. The clinician plans a regenerative endodontic procedure (REP). Which concentration of Sodium Hypochlorite (NaOCl) and which intracanal medicament are currently recommended by the AAE to maximize the survival of Stem Cells of the Apical Papilla (SCAP)?",
+    "options": [
+      "5.25% NaOCl and Triple Antibiotic Paste (100 mg/mL)",
+      "1.5% NaOCl and Calcium Hydroxide",
+      "2.5% NaOCl and 17% EDTA",
+      "0.5% NaOCl and Formocresol"
+    ],
+    "correctAnswer": 1,
+    "category": "Regenerative Endodontics",
+    "tier": 3,
+    "explanation": "CORRECT: Current AAE and ESE guidelines recommend 1.5% NaOCl (to minimize stem cell toxicity) and either Calcium Hydroxide or a low concentration of Triple Antibiotic Paste (1-5 mg/mL) that does not discolor the tooth. INCORRECT: A - 5.25% NaOCl is too toxic for SCAP; B - This is the standard recommended protocol; C - EDTA is used as a final rinse to release growth factors, but it's not a medicament; D - Formocresol is contraindicated in modern endodontics. CLINICAL PEARL: The key to REPs is 'minimal toxicity'; high concentrations of NaOCl or antibiotics will kill the very stem cells needed for regeneration. REFERENCE: AAE Clinical Considerations for Regenerative Endodontics (2021).",
+    "clinicalPearl": "In regenerative endodontics, use 1.5% NaOCl to protect Stem Cells of the Apical Papilla (SCAP).",
+    "reference": "AAE 2021"
+  },
+  {
+    "question": "A 45-year-old male presents with localized 8mm probing depths on the distal aspect of tooth 36. The tooth is vital to cold and has no restorations. Radiographs show angular bone loss limited to the distal root. There is no evidence of apical rarefaction. What is the most appropriate initial management?",
+    "options": [
+      "Initiate root canal treatment followed by scaling and root planing",
+      "Perform scaling and root planing and re-evaluate in 3 months",
+      "Perform a gingivectomy to reduce the deep distal pocket",
+      "Extract the tooth and plan for a dental implant"
+    ],
+    "correctAnswer": 1,
+    "category": "Endo-Perio Lesions",
+    "tier": 2,
+    "explanation": "CORRECT: This is a primary periodontal lesion because the tooth is vital and the bone loss is marginal/angular. Initial treatment should be periodontal therapy. INCORRECT: A - RCT is not indicated for a vital tooth without endodontic disease; B - Correct approach; C - Gingivectomy does not treat the underlying pocket/infection in this case; D - Extraction is premature for a restorable tooth with a periodontal issue. CLINICAL PEARL: Never perform root canal treatment on a vital tooth simply because there is a periodontal pocket; treat the periodontium first. REFERENCE: Simon, Glick, and Frank (1972) classification.",
+    "clinicalPearl": "For primary periodontal lesions, treat the periodontal condition first; endodontic treatment is only needed if the pulp becomes non-vital.",
+    "reference": "Simon et al. 1972"
+  },
+  {
+    "question": "During the instrumentation of the MB canal of tooth 47, a size 20 .04 taper NiTi file separates in the apical third, 3mm from the working length. The fragment is wedged. The clinician is able to pass a size 08 K-file alongside the fragment but cannot bypass it with a size 10. The tooth was originally vital. What is the most evidence-based management?",
+    "options": [
+      "Attempt to remove the fragment using ultrasonic tips under high magnification",
+      "Bypass the fragment using a size 06 K-file and perform a strip perforation",
+      "Clean and shape to the level of the fragment and obturate the canal",
+      "Perform an immediate apicoectomy to remove the separated fragment"
+    ],
+    "correctAnswer": 2,
+    "category": "Endodontic Mishaps (separated instruments, perforations, ledges)",
+    "tier": 3,
+    "explanation": "CORRECT: In a vital tooth, the prognosis remains high even if an instrument separates, provided the canal was mostly clean. If it cannot be safely removed or bypassed without excessive tooth structure loss (like a strip perforation), cleaning/shaping and obturating to the fragment is the safest option. INCORRECT: A - Apical third NiTi fragments are extremely difficult to remove and carry a high risk of perforation; B - Strip perforations significantly worsen the prognosis; C - This is the standard conservative approach for vital cases; D - Surgery is only indicated if a lesion develops later. CLINICAL PEARL: The prognosis of a separated instrument depends more on the preoperative status (vital vs. necrotic) than the fragment itself. REFERENCE: Simon et al. (2008) - Outcomes of separated instruments.",
+    "clinicalPearl": "In vital cases, a separated instrument in the apical third is often best managed by obturating to the fragment level rather than risking perforation during removal.",
+    "reference": "Simon et al. 2008"
+  },
+  {
+    "question": "A 48-year-old female presents with persistent, dull pain in the left maxillary posterior region for 4 months. She has visited her GP multiple times for suspected 'sinusitis' and received antibiotics with only temporary relief. Clinical exam shows tooth 26 has a large composite restoration and is non-responsive to cold/EPT. Percussion is mildly positive. CBCT (coronal view) shows a localized dome-shaped opacification (mucosal thickening) of the left maxillary sinus floor directly above the roots of tooth 26. What is the most likely diagnosis and appropriate management?",
+    "options": [
+      "Chronic Rhinosinusitis; Refer to ENT for sinus surgery",
+      "Maxillary Sinusitis of Endodontic Origin (MSEO); Perform RCT on tooth 26",
+      "Symptomatic Irreversible Pulpitis; Perform RCT on tooth 26",
+      "Oroantral Fistula; Perform surgical closure of the sinus"
+    ],
+    "correctAnswer": 1,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 4,
+    "explanation": "CORRECT: MSEO is a condition where endodontic infection causes localized sinus pathosis. The dome-shaped mucosal thickening (periapical mucositis) is a classic CBCT finding. Treatment of the endodontic infection (RCT) typically resolves the sinus symptoms. INCORRECT: A - ENT referral is often done but the cause is dental; B - Correct; C - The tooth is non-vital, so it is Pulpal Necrosis, not Irreversible Pulpitis; D - No history of extraction or communication is provided. CLINICAL PEARL: Approximately 40% of all maxillary sinusitis cases have a dental origin; always check the vitality of posterior maxillary teeth in 'chronic sinusitis' patients. REFERENCE: AAE Position Statement on Maxillary Sinusitis of Endodontic Origin.",
+    "clinicalPearl": "In cases of 'unilateral sinusitis' that fail to resolve with antibiotics, suspect Maxillary Sinusitis of Endodontic Origin (MSEO) and test tooth vitality.",
+    "reference": "AAE Position Statement"
+  },
+  {
+    "question": "A 35-year-old male presents with severe, spontaneous pain in tooth 46. He is unable to sleep. An IANB with 2 cartridges of 2% Lidocaine results in profound lip and tongue numbness, but the tooth remains extremely sensitive to instrumentation. This phenomenon, often called a 'hot pulp', is primarily attributed to which physiological change in the pulp?",
+    "options": [
+      "Downregulation of Tetrodotoxin-sensitive (TTX-S) sodium channels",
+      "Activation of the hydrodynamic flow through dentinal tubules",
+      "Upregulation of Tetrodotoxin-resistant (TTX-R) sodium channels",
+      "Immediate neutralization of the anesthetic by the acidic pH of the pulp"
+    ],
+    "correctAnswer": 2,
+    "category": "Local Anesthesia in Endodontics",
+    "tier": 2,
+    "explanation": "CORRECT: Inflammation in the pulp leads to the upregulation of TTX-R sodium channels (specifically Nav 1.8 and 1.9), which are significantly less sensitive to Lidocaine. INCORRECT: A - TTX-S channels are the ones Lidocaine easily blocks; B - Hydrodynamics explains dentin hypersensitivity, not anesthesia failure; C - Correct mechanism; D - While local pH affects anesthetic onset in tissues, the internal pulpal pH isn't the primary reason for IANB failure. CLINICAL PEARL: For a 'hot pulp' mandibular molar, an IANB alone has a failure rate as high as 70%; always supplement with intraosseous or intraligamentary injections. REFERENCE: Hargreaves & Keiser (2002).",
+    "clinicalPearl": "In 'hot pulp' cases, lidocaine fails because inflammatory mediators upregulate sodium channels (TTX-R) that are resistant to standard local anesthetics.",
+    "reference": "Hargreaves & Keiser 2002"
+  },
+  {
+    "question": "A 62-year-old female patient with a history of breast cancer and bone metastases is currently receiving monthly IV injections of Zoledronate (Zometa). She presents with tooth 46, which has Symptomatic Irreversible Pulpitis. What is the safest management according to AAOMS guidelines to minimize the risk of MRONJ?",
+    "options": [
+      "Extract the tooth under a 3-month 'drug holiday' of Zoledronate",
+      "Perform non-surgical root canal treatment with minimal trauma to the gingiva",
+      "Perform a surgical root-end resection to ensure complete lesion removal",
+      "Prescribe long-term antibiotics and avoid any clinical intervention"
+    ],
+    "correctAnswer": 1,
+    "category": "Systemic Considerations (MRONJ, anticoagulants, diabetes)",
+    "tier": 2,
+    "explanation": "CORRECT: For patients on high-dose IV bisphosphonates, non-surgical endodontic treatment is far safer than extraction, as it avoids exposing alveolar bone and triggering MRONJ. INCORRECT: A - Drug holidays for IV bisphosphonates are controversial and often ineffective due to the long half-life in bone; extraction is a high-risk trigger; B - Correct; C - Surgery is contraindicated as it involves bone manipulation; D - No intervention will lead to infection, which can also trigger MRONJ. CLINICAL PEARL: In high-risk MRONJ patients, endodontic treatment (even for teeth with poor prognosis) is usually preferred over extraction to maintain bone integrity. REFERENCE: AAOMS Position Paper on MRONJ (2022).",
+    "clinicalPearl": "For patients on IV bisphosphonates, always prioritize non-surgical root canal treatment over extraction to avoid triggering MRONJ.",
+    "reference": "AAOMS 2022"
+  },
+  {
+    "question": "A 45-year-old male presents with sharp pain on biting on tooth 36. He also reports sharp, brief sensitivity to cold. A crack is visible on the mesial marginal ridge. Probing depths are 3mm circumferentially. A temporary orthodontic band is placed, and the biting pain disappears. According to the 2019 Cracked Tooth Consensus, what is the next step?",
+    "options": [
+      "Perform an immediate root canal treatment and place a full-coverage crown",
+      "Remove the temporary band and monitor the tooth for 6 months",
+      "Place a permanent full-coverage crown and monitor pulpal status",
+      "Perform a surgical exploratory flap to check for root extension"
+    ],
+    "correctAnswer": 2,
+    "category": "Cracked Tooth Syndrome",
+    "tier": 3,
+    "explanation": "CORRECT: If a tooth has biting pain but no signs of irreversible pulpitis or apical periodontitis, and the pain is relieved by a band/temp crown, the treatment of choice is a permanent crown. RCT is only indicated if pulpal symptoms persist or develop. INCORRECT: A - RCT is not needed for reversible pulpitis; B - Monitoring without protection risks the crack propagating; C - Correct; D - Surgery is only needed if a deep localized pocket suggests the crack has reached the root. CLINICAL PEARL: The 'Cusp-Restoration' test (band or temporary crown) is diagnostic; if pain stops, a permanent crown is the definitive treatment. REFERENCE: AAE/Cracked Tooth Consensus 2019.",
+    "clinicalPearl": "If biting pain is relieved by a temporary band and the pulp is vital, a full-coverage crown is the definitive treatment, not RCT.",
+    "reference": "AAE 2019"
+  },
+  {
+    "question": "When removing the smear layer during final irrigation, which protocol provides the most effective clean surface for sealer adaptation while minimizing the risk of dentin erosion?",
+    "options": [
+      "17% EDTA for 1 minute, followed by a final rinse of 5.25% NaOCl",
+      "17% EDTA for 5 minutes, followed by a final rinse of sterile saline",
+      "10% Citric Acid for 1 minute, followed by a final rinse of 2% Chlorhexidine",
+      "37% Phosphoric Acid for 15 seconds, followed by 5.25% NaOCl"
+    ],
+    "correctAnswer": 0,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 3,
+    "explanation": "CORRECT: 1 minute of 17% EDTA is sufficient to remove the smear layer. Following it with NaOCl helps remove any remaining organic matter exposed by the EDTA, but prolonged EDTA exposure (>1-5 mins) causes excessive peritubular and intertubular dentin erosion. INCORRECT: A - Correct protocol; B - 5 minutes is too long and causes erosion; C - Citric acid is a chelator, but CHX does not dissolve tissue; D - Phosphoric acid is too aggressive for intraradicular use. CLINICAL PEARL: Limit EDTA to 1 minute to prevent weakening the root dentin through over-decalcification. REFERENCE: Teixeira et al. (2005).",
+    "clinicalPearl": "Limit 17% EDTA irrigation to 1 minute to remove the smear layer without causing significant dentin erosion.",
+    "reference": "Teixeira et al. 2005"
+  },
+  {
+    "question": "Which property of Calcium Hydroxide is most critical for its function as an intracanal medicament, and what is its primary limitation against certain endodontic pathogens?",
+    "options": [
+      "Low pH; fails to neutralize acidic bacterial byproducts",
+      "High pH (12.5); fails to penetrate dense biofilms of E. faecalis",
+      "Ability to dissolve gutta-percha; fails to kill anaerobic bacteria",
+      "Release of oxygen; fails to stimulate hard tissue formation"
+    ],
+    "correctAnswer": 1,
+    "category": "Pharmacology & Intracanal Medicaments",
+    "tier": 2,
+    "explanation": "CORRECT: The high pH is responsible for its antimicrobial effect and tissue-dissolving support. However, E. faecalis has a proton pump mechanism that allows it to survive in high pH environments, especially within biofilms or dentinal tubules. INCORRECT: A - It has a high pH, not low; B - Correct; C - It does not dissolve gutta-percha; D - It does not release oxygen; it stimulates hard tissue through alkaline phosphatase activation. CLINICAL PEARL: Calcium hydroxide requires at least 7 days in the canal to reach its maximum antimicrobial potential. REFERENCE: Siqueira & Lopes (1999).",
+    "clinicalPearl": "Calcium hydroxide's high pH (12.5) is effective against most bacteria but can be resisted by Enterococcus faecalis proton pumps.",
+    "reference": "Siqueira & Lopes 1999"
+  },
+  {
+    "question": "During the obturation of a maxillary central incisor with a large, oval canal, a clinician uses a single-cone bioceramic technique. What is the most significant concern regarding this technique in a non-round canal configuration?",
+    "options": [
+      "The sealer will shrink significantly upon setting, leaving voids",
+      "The gutta-percha cone will not provide enough hydraulic pressure for the sealer",
+      "The bioceramic material will resorb over time if it is in a large bulk",
+      "The heat from the system will neutralize the bioactive properties of the sealer"
+    ],
+    "correctAnswer": 1,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 3,
+    "explanation": "CORRECT: Single-cone techniques rely on the gutta-percha to act as a plunger to push the sealer into irregularities. In oval canals, a single round cone leaves large areas of sealer that may not be properly 'pressurized' into the lateral anatomy. INCORRECT: A - Bioceramics are dimensionally stable (or slightly expand), they don't shrink; B - Correct; C - Bioceramics are generally stable and do not resorb like older sealers; D - Single-cone is a cold technique; heat is not typically used. CLINICAL PEARL: For oval canals, even when using bioceramic sealers, consider a modified technique (like adding accessory cones) to ensure better hydraulic distribution. REFERENCE: Guivarc'h et al. (2015).",
+    "clinicalPearl": "In oval canals, a single-cone technique may fail to provide sufficient hydraulic pressure to seal lateral irregularities.",
+    "reference": "Guivarc'h et al. 2015"
+  },
+  {
+    "question": "A 12-year-old male presents with tooth 11, which was extrusively luxated 3mm during a football game 30 minutes ago. The tooth is mobile but the root is not fractured. According to IADT 2020 guidelines, what is the appropriate management?",
+    "options": [
+      "Reposition the tooth, splint for 2 weeks, and monitor pulp vitality",
+      "Perform immediate root canal treatment and splint for 4 weeks",
+      "Reposition the tooth, splint for 4 weeks, and perform RCT in 2 weeks",
+      "Leave the tooth in the extruded position to allow for spontaneous re-eruption"
+    ],
+    "correctAnswer": 0,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 2,
+    "explanation": "CORRECT: For extrusive luxations, the IADT 2020 recommends repositioning, a flexible splint for 2 weeks, and monitoring. RCT is only done if necrosis is confirmed. INCORRECT: A - Correct; B - Immediate RCT is not indicated, especially in young patients where revascularization is possible; C - 4 weeks is for alveolar fractures or root fractures, not simple extrusion; D - Spontaneous eruption is for intrusion, not extrusion. CLINICAL PEARL: In young patients with luxation injuries, pulp canal obliteration (PCO) is a common sign of vitality; do not initiate RCT based on PCO alone. REFERENCE: IADT 2020 Trauma Guidelines.",
+    "clinicalPearl": "For extrusive luxations, reposition and splint with a flexible wire for 2 weeks; monitor for vitality rather than performing immediate RCT.",
+    "reference": "IADT 2020 Guidelines"
+  },
+  {
+    "question": "A 55-year-old heavy smoker with a history of periodontal disease requires retreatment of tooth 16. A previous clinician separated a large NiTi file in the MB1 canal and created a strip perforation in the furcal area of the mesial root while trying to bypass it. There is a 9mm periodontal pocket communicating with the perforation. Which clinical synthesis is most accurate?",
+    "options": [
+      "The prognosis is favorable if the perforation is sealed with MTA immediately",
+      "The prognosis is hopeless due to the location and periodontal communication",
+      "The prognosis is guarded; the separated instrument is the primary cause of failure",
+      "The prognosis is favorable because smokers have a reduced inflammatory response"
+    ],
+    "correctAnswer": 1,
+    "category": "Endodontic Mishaps (separated instruments, perforations, ledges)",
+    "tier": 4,
+    "explanation": "CORRECT: Perforations that communicate with the oral cavity (via the sulcus/pocket) have a very poor/hopeless prognosis because they are constantly contaminated by biofilm. Smoking and periodontal disease further degrade the outcome. INCORRECT: A - Perforations with pocket communication rarely heal even with MTA; B - Correct; C - The perforation and pocket are much more significant than the instrument fragment; D - Smoking actually worsens the prognosis. CLINICAL PEARL: A perforation's prognosis is determined by size, time since occurrence, and critically, whether it communicates with the periodontal sulcus. REFERENCE: Fuss & Trope (1996) - Classification of perforations.",
+    "clinicalPearl": "A perforation that communicates with the periodontal sulcus has a hopeless prognosis due to continuous bacterial contamination.",
+    "reference": "Fuss & Trope 1996"
+  },
+  {
+    "question": "A 42-year-old female presents with persistent, poorly localized aching pain on the right side of her face. She points to tooth 46 as the source. The tooth has a shallow filling and is vital. No periapical changes are seen. Deep palpation of the masseter muscle triggers the same aching pain and refers it specifically to the mandibular molars. What is the most likely diagnosis?",
+    "options": [
+      "Symptomatic Irreversible Pulpitis of tooth 46",
+      "Trigeminal Neuralgia (V3 branch)",
+      "Myofascial Pain referred from masticatory muscles",
+      "Atypical Odontalgia (Phantom Tooth Pain)"
+    ],
+    "correctAnswer": 2,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 4,
+    "explanation": "CORRECT: Myofascial pain often refers to teeth. The fact that the tooth is vital, has no pathology, and the pain is reproduced by palpating a muscle trigger point confirms the diagnosis. INCORRECT: A - Tooth 46 is vital and pain is not pulpal; B - Trigeminal neuralgia is sharp, electric-shock-like, and triggered by light touch, not dull and aching; C - Correct; D - Atypical odontalgia usually occurs after an extraction or RCT. CLINICAL PEARL: Always palpate the muscles of mastication when a patient reports dull, aching pain in a clinically sound, vital tooth. REFERENCE: Okeson (2019) - Management of TMD.",
+    "clinicalPearl": "Referral of pain from the masseter muscle to the mandibular molars is a common 'masquerader' of endodontic pain.",
+    "reference": "Okeson 2019"
+  },
+  {
+    "question": "A 34-year-old female presents for a root canal treatment on tooth 16. During the evaluation of a small-field of view (FOV) CBCT taken to locate a suspected MB2 canal, the clinician examines the axial slices. At which specific location is the MB2 orifice most consistently found relative to the MB1 and Palatal (P) canal orifices?",
+    "options": [
+      "Mesial to a line connecting the MB1 and Palatal canal orifices",
+      "Directly on the line connecting the MB1 and Palatal canal orifices",
+      "Lingual to a line connecting the MB1 and Palatal canal orifices",
+      "Distal to a line connecting the MB1 and Palatal canal orifices"
+    ],
+    "correctAnswer": 0,
+    "category": "CBCT Interpretation",
+    "tier": 2,
+    "explanation": "CORRECT: [MB2 is generally located mesial to the line connecting MB1 and P canals, typically within 2-3mm of the MB1 orifice]. INCORRECT: A - [Incorrect because mesial is the correct anatomical direction]; B - [The MB2 is rarely perfectly collinear with MB1 and P]; C - [Lingual/palatal placement is less accurate than mesial-palatal]; D - [Distal placement would move the orifice toward the trifurcation]. CLINICAL PEARL: Use the 'troughing' technique mesial to the MB1-P line under magnification to safely uncover the MB2. REFERENCE: Kulild and Peters (1990)",
+    "clinicalPearl": "When searching for the MB2 in tooth 16, troughing should be focused mesially to the main MB1-P groove to avoid furcal perforation.",
+    "reference": "Kulild and Peters (1990)"
+  },
+  {
+    "question": "A 42-year-old male presents with intermittent, dull pain in tooth 26. Clinical examination reveals a large distal-occlusal composite restoration with secondary caries. The tooth is non-responsive to cold and electric pulp testing (EPT). Radiographs show a 3mm x 3mm well-defined periapical radiolucency associated with the palatal root. The tooth is not sensitive to percussion or palpation. What is the most accurate AAE diagnostic classification?",
+    "options": [
+      "Pulpal Necrosis with Symptomatic Apical Periodontitis",
+      "Pulpal Necrosis with Asymptomatic Apical Periodontitis",
+      "Asymptomatic Irreversible Pulpitis with Normal Apical Tissues",
+      "Previously Initiated Therapy with Asymptomatic Apical Periodontitis"
+    ],
+    "correctAnswer": 1,
+    "category": "Complex Diagnosis & AAE Classification",
+    "tier": 2,
+    "explanation": "CORRECT: [The lack of response to vitality tests confirms necrosis, and the presence of a radiolucency without clinical symptoms like percussion sensitivity confirms asymptomatic apical periodontitis]. INCORRECT: A - [Symptomatic apical periodontitis requires tenderness to percussion or biting]; C - [Irreversible pulpitis requires a vital response to testing]; D - [Previously initiated therapy refers to a tooth where the pulp has been partially removed]. CLINICAL PEARL: Radiographic evidence of a lesion in a non-vital, asymptomatic tooth always points to Asymptomatic Apical Periodontitis. REFERENCE: AAE Glossary of Endodontic Terms (2020)",
+    "clinicalPearl": "A tooth can have a significant periapical lesion and remain completely asymptomatic to percussion if the cortical plate has not been breached.",
+    "reference": "AAE Glossary of Endodontic Terms (2020)"
+  },
+  {
+    "question": "A 22-year-old male presents with tooth 11 avulsed 90 minutes ago during a basketball game. The tooth was kept in a dry napkin for the entire duration. The patient is healthy and the apex of tooth 11 is fully closed. According to the IADT 2020 guidelines, which protocol for root surface management is mandatory before replantation to manage the risk of inflammatory resorption?",
+    "options": [
+      "Soaking the tooth in Hank's Balanced Salt Solution for 30 minutes",
+      "Scrubbing the root surface with 2% chlorhexidine for 5 minutes",
+      "Removing the periodontal ligament and soaking in 2% Sodium Fluoride",
+      "Applying a thick layer of Calcium Hydroxide paste to the root surface"
+    ],
+    "correctAnswer": 2,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 3,
+    "explanation": "CORRECT: [For a closed apex tooth with >60 min dry time, the PDL is necrotic. Removal of the PDL followed by fluoride treatment (2% NaF for 20 min) is recommended to delay replacement resorption]. INCORRECT: A - [HBSS is for preserving viable PDL, which is not possible after 90 mins dry time]; B - [Scrubbing with CHX is not a standard IADT protocol for necrotic PDL]; D - [Ca(OH)2 is used intracanal, not as a root surface coating before replantation]. CLINICAL PEARL: In late-replantation cases (dry time >60 mins), the goal shifts from PDL healing to slowing down unavoidable osseous replacement. REFERENCE: IADT 2020 Guidelines",
+    "clinicalPearl": "Replacement resorption (ankylosis) is an expected outcome for any avulsed tooth with a dry time exceeding 60 minutes.",
+    "reference": "IADT 2020 Guidelines"
+  },
+  {
+    "question": "During the final irrigation protocol of a necrotic tooth 46, a clinician chooses to use 17% EDTA followed immediately by 5.25% Sodium Hypochlorite (NaOCl). What is the primary chemical consequence of using these two irrigants in this specific sequence without an intermediate rinse?",
+    "options": [
+      "Formation of a carcinogenic precipitate known as Para-chloroaniline",
+      "Rapid inactivation of the chlorine in NaOCl, reducing its efficacy",
+      "Increased risk of dentinal erosion and structural weakening of the root",
+      "Creation of an insoluble white precipitate that blocks dentinal tubules"
+    ],
+    "correctAnswer": 1,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 2,
+    "explanation": "CORRECT: [EDTA and NaOCl interact chemically where EDTA neutralizes the available chlorine in NaOCl, rendering the NaOCl ineffective for tissue dissolution]. INCORRECT: A - [Para-chloroaniline is formed by the interaction of NaOCl and Chlorhexidine]; C - [Erosion is caused by prolonged EDTA exposure, but the sequence itself specifically inactivates the NaOCl]; D - [Insoluble white precipitates are characteristic of EDTA and CHX interactions]. CLINICAL PEARL: Always use a distilled water or saline rinse between EDTA and NaOCl to maintain the proteolytic activity of the hypochlorite. REFERENCE: Zehnder (2006)",
+    "clinicalPearl": "The 'final' rinse should always be NaOCl after EDTA to ensure any collagen exposed by the chelator is properly dissolved.",
+    "reference": "Zehnder (2006)"
+  },
+  {
+    "question": "While instrumenting the MB canal of tooth 37, a size 20/.04 taper NiTi file separates in the apical third, 2mm short of the working length. The fragment is wedged beyond a curve. The clinician can pass a size 10 K-file alongside the fragment but cannot bypass it with larger files. The tooth was originally necrotic with a 4mm periapical lesion. What is the most evidence-based management to maximize the long-term prognosis?",
+    "options": [
+      "Refer immediately for apical microsurgery to remove the separated fragment",
+      "Clean and shape to the level of the fragment and obturate the canal",
+      "Attempt to bypass the fragment using an ultrasonic tip and high magnification",
+      "Place Calcium Hydroxide and attempt to bypass in a subsequent visit"
+    ],
+    "correctAnswer": 1,
+    "category": "Endodontic Mishaps (separated instruments, perforations, ledges)",
+    "tier": 3,
+    "explanation": "CORRECT: [In many cases, trying to bypass a fragment beyond a curve leads to ledging or strip perforation. If a bypass is not easily achieved, cleaning, shaping, and obturating to the fragment level is often the safest course]. INCORRECT: A - [Surgery is a secondary option if the case fails, not the immediate first choice]; C - [Ultrasonic removal of fragments beyond a curve carries a high risk of root perforation]; D - [Waiting for a second visit does not change the mechanical difficulty of the bypass]. CLINICAL PEARL: The prognosis of a separated instrument depends more on the microbial status of the canal and the stage of instrumentation than the fragment itself. REFERENCE: Simon et al. (2008)",
+    "clinicalPearl": "When a file separates beyond a curve, the risk of iatrogenic damage during removal usually outweighs the benefit of fragment retrieval.",
+    "reference": "Simon et al. (2008)"
+  },
+  {
+    "question": "A 55-year-old male presents with a localized 10mm periodontal pocket on the mid-buccal aspect of tooth 46. The tooth has a Grade II furcation involvement. Cold and EPT testing yield no response. Radiographs show a radiolucency extending from the furcation to the apex of the mesial root. No restorations or caries are present. What is the most appropriate diagnostic sequence and initial treatment?",
+    "options": [
+      "Primary periodontal lesion; perform scaling and root planing first",
+      "Primary endodontic lesion; perform root canal treatment first",
+      "True combined lesion; perform endo and perio therapy simultaneously",
+      "Primary endodontic with secondary perio; perform root canal first"
+    ],
+    "correctAnswer": 3,
+    "category": "Endo-Perio Lesions",
+    "tier": 2,
+    "explanation": "CORRECT: [A non-vital tooth with a localized deep pocket and radiographic furcal involvement where the endodontic infection has drained through the sulcus is a primary endodontic lesion with secondary periodontal involvement. RCT must be done first]. INCORRECT: A - [Periodontal lesions usually involve vital teeth unless it's a combined case]; B - [This doesn't account for the secondary periodontal involvement already present]; C - [Simultaneous therapy is less effective as the endo component should be resolved to allow perio healing]. CLINICAL PEARL: If a tooth is non-vital, the endodontic component must always be addressed before or during the early stages of periodontal therapy. REFERENCE: Simon et al. (1972)",
+    "clinicalPearl": "A 'narrow' deep pocket in a non-vital tooth with no history of periodontitis is a classic sign of an endodontic lesion draining through the PDL.",
+    "reference": "Simon et al. (1972)"
+  },
+  {
+    "question": "Calcium silicate-based sealers (bioceramics) have gained popularity due to their bioactivity and biocompatibility. What is the primary chemical product of the setting reaction of these materials that contributes to their ability to form a chemical bond with dentin?",
+    "options": [
+      "Formation of a calcium-depleted silica-rich gel layer",
+      "Production of Calcium Hydroxide and hydroxyapatite",
+      "Release of aluminum silicate and phosphoric acid",
+      "Generation of a polymerized resin-dentin hybrid layer"
+    ],
+    "correctAnswer": 1,
+    "category": "Bioceramics & Materials Science",
+    "tier": 1,
+    "explanation": "CORRECT: [The hydration of calcium silicates produces a calcium silicate hydrate gel and calcium hydroxide. In the presence of phosphate-buffered saline, hydroxyapatite forms on the surface]. INCORRECT: A - [The silica gel is an intermediate, not the final bioactive product]; C - [Aluminum is generally excluded from modern bioceramics to reduce toxicity]; D - [This describes resin-based sealers, not bioceramics]. CLINICAL PEARL: Bioceramic sealers require moisture from the dentinal tubules to initiate the setting reaction and achieve bioactivity. REFERENCE: Koch and Brave (2009)",
+    "clinicalPearl": "Unlike traditional sealers, bioceramic sealers should not be used in a canal that is bone-dry; a slightly moist environment aids the setting reaction.",
+    "reference": "Koch and Brave (2009)"
+  },
+  {
+    "question": "A clinician is treating a mandibular second molar (tooth 37) and identifies a C-shaped canal configuration. According to Fan's classification, which specific anatomical feature is characteristic of a Category C2 (semicolon shape) canal?",
+    "options": [
+      "A continuous C-shape from the pulp chamber to the apex",
+      "Two separate canals that merge into one at the apical foramen",
+      "One main canal and one smaller, separate 'island' canal",
+      "A configuration where the MB and ML canals are joined"
+    ],
+    "correctAnswer": 2,
+    "category": "Root Canal Morphology & Complex Anatomy",
+    "tier": 2,
+    "explanation": "CORRECT: [Category C2 (semicolon shape) is defined by the discontinuation of the 'C' shape, where a separate canal is present and the main canal is 'C' or 'U' shaped]. INCORRECT: A - [This describes Category C1]; C - [Islands are not part of the standard Fan classification nomenclature]; D - [Joining of MB and ML is a feature of C1 or C2 but doesn't define the semicolon shape]. CLINICAL PEARL: C-shaped canals have extremely thin lingual or buccal walls; avoid over-instrumentation to prevent strip perforations. REFERENCE: Fan et al. (2004)",
+    "clinicalPearl": "In C-shaped canals, the isthmus area is often very thin; ultrasonic activation of irrigants is safer and more effective than aggressive filing.",
+    "reference": "Fan et al. (2004)"
+  },
+  {
+    "question": "An 8-year-old patient presents with a complicated crown fracture of tooth 11 following a fall 2 hours ago. The pulp exposure is approximately 1.5mm. The tooth is vital and has an open apex. What is the most appropriate management according to Cvek’s principles for apexogenesis?",
+    "options": [
+      "Direct pulp capping with Mineral Trioxide Aggregate (MTA)",
+      "Partial pulpotomy (Cvek pulpotomy) to a depth of 2mm",
+      "Full cervical pulpotomy followed by a Calcium Hydroxide base",
+      "Nonsurgical root canal treatment and apexification with MTA"
+    ],
+    "correctAnswer": 1,
+    "category": "Vital Pulp Therapy",
+    "tier": 2,
+    "explanation": "CORRECT: [Partial pulpotomy (Cvek) is indicated for traumatic exposures in young permanent teeth to preserve pulp vitality for continued root development]. INCORRECT: A - [Direct pulp capping has a lower success rate than partial pulpotomy for traumatic exposures]; C - [Full pulpotomy is more invasive and usually reserved for larger or older exposures]; D - [Apexification is only for necrotic teeth; this pulp is vital]. CLINICAL PEARL: The time elapsed since injury (up to several days) is less critical for the success of a Cvek pulpotomy than the ability to control hemorrhage. REFERENCE: Cvek (1978)",
+    "clinicalPearl": "The goal of a Cvek pulpotomy is to remove only the superficially inflamed tissue, which is typically found within the first 2mm of the exposure site.",
+    "reference": "Cvek (1978)"
+  },
+  {
+    "question": "A clinician is performing a regenerative endodontic procedure (REP) on tooth 21 with an open apex. According to the AAE 2021 clinical considerations, which concentration of Sodium Hypochlorite (NaOCl) and which specific intracanal medicament protocol are recommended to promote Stem Cells of the Apical Papilla (SCAP) survival?",
+    "options": [
+      "5.25% NaOCl and Triple Antibiotic Paste (1 mg/mL)",
+      "1.5% NaOCl and Calcium Hydroxide or Triple Antibiotic Paste (1 mg/mL)",
+      "2.5% NaOCl and formocresol placed on a cotton pellet",
+      "0.5% NaOCl and double antibiotic paste at 100 mg/mL concentration"
+    ],
+    "correctAnswer": 1,
+    "category": "Regenerative Endodontics",
+    "tier": 3,
+    "explanation": "CORRECT: [Lower concentrations of NaOCl (1.5%) and low-concentration antibiotic pastes (1 mg/mL) or Ca(OH)2 are recommended to minimize toxicity to stem cells]. INCORRECT: A - [5.25% NaOCl is too cytotoxic for SCAP survival in regenerative procedures]; C - [Formocresol is highly toxic and not used in modern REPs]; D - [100 mg/mL antibiotic paste is too concentrated and will kill stem cells]. CLINICAL PEARL: High concentrations of NaOCl and antibiotics are effective for disinfection but deleterious to the regenerative potential of the apical tissues. REFERENCE: AAE Clinical Considerations for Regenerative Endodontics (2021)",
+    "clinicalPearl": "Regenerative endodontics prioritizes stem cell viability over total sterility; hence, 1.5% NaOCl is the preferred concentration.",
+    "reference": "AAE Clinical Considerations for Regenerative Endodontics (2021)"
+  },
+  {
+    "question": "A 32-year-old patient presents with a well-defined, 'moth-eaten' radiolucency at the cervical area of tooth 11. The pulp responds normally to cold. Using the SLOB rule, the lesion moves in the same direction as the X-ray tube shift. Clinical probing reveals a sound-able defect below the gingival margin that bleeds easily. What is the most likely diagnosis?",
+    "options": [
+      "Internal inflammatory root resorption",
+      "External cervical root resorption",
+      "Cervical caries of the root surface",
+      "Internal replacement root resorption"
+    ],
+    "correctAnswer": 1,
+    "category": "Resorption (internal, external, cervical — Heithersay classification)",
+    "tier": 2,
+    "explanation": "CORRECT: [The clinical presentation (vital pulp, bleeding on probing the defect) and radiographic findings (same direction shift indicates palatally/lingually located ECRR) match external cervical resorption]. INCORRECT: A - [Internal resorption stays centered on the canal regardless of the angle]; C - [Caries usually has a more defined shape and doesn't typically cause profuse bleeding on probing]; D - [Internal replacement resorption shows a clouded canal space, not a moth-eaten cervical defect]. CLINICAL PEARL: If a lesion moves relative to the canal when taking an angled radiograph (SLOB rule), it is an external resorption defect. REFERENCE: Heithersay (1999)",
+    "clinicalPearl": "External cervical resorption characteristically leaves the pulp protected by a thin layer of 'predentin' until the very late stages.",
+    "reference": "Heithersay (1999)"
+  },
+  {
+    "question": "A 50-year-old male requires retreatment of tooth 24. The 15-year-old gutta-percha is extremely hard and brittle. The clinician decides to use a solvent to assist in removal. Which of the following solvents is the most effective at softening aged gutta-percha but requires the most stringent safety precautions due to its volatility and potential toxicity?",
+    "options": [
+      "Methyl chloroform",
+      "Orange oil (d-limonene)",
+      "Eucalyptol",
+      "Chloroform"
+    ],
+    "correctAnswer": 3,
+    "category": "Nonsurgical Retreatment",
+    "tier": 2,
+    "explanation": "CORRECT: [Chloroform remains the most effective and rapid solvent for gutta-percha, although it is volatile and must be handled carefully]. INCORRECT: A - [Methyl chloroform is less effective and less commonly used in endodontics]; B - [Orange oil is safe and pleasant-smelling but works much slower than chloroform]; C - [Eucalyptol requires heating to be effective and is significantly slower]. CLINICAL PEARL: Chloroform is particularly useful for removing gutta-percha from complex anatomy where mechanical instruments cannot reach. REFERENCE: Kaplowitz (1990)",
+    "clinicalPearl": "Despite safety concerns, Chloroform is the 'gold standard' for GP dissolution in retreatment because it dissolves the material almost instantly.",
+    "reference": "Kaplowitz (1990)"
+  },
+  {
+    "question": "A 45-year-old patient reports sharp pain on biting on tooth 36. A crack is visible on the mesial marginal ridge. Probing depths are 3mm except for a single 9mm site on the mid-buccal. The tooth is vital and extremely sensitive to cold. Transillumination shows the crack does not cross the central groove. What is the most likely prognosis for this tooth?",
+    "options": [
+      "Good; the tooth requires a full-coverage crown only",
+      "Fair; the tooth requires root canal treatment and a crown",
+      "Poor; the deep localized pocket suggests a vertical root fracture",
+      "Excellent; the crack is limited to the enamel and dentin"
+    ],
+    "correctAnswer": 2,
+    "category": "Cracked Tooth Syndrome",
+    "tier": 2,
+    "explanation": "CORRECT: [A single, deep, narrow probing depth associated with a crack is a classic sign of a vertical root fracture (VRF), which carries a hopeless/poor prognosis]. INCORRECT: A - [A crown will not resolve a VRF]; B - [RCT is contraindicated if a VRF is confirmed]; D - [A 9mm pocket indicates the fracture has extended deep into the root]. CLINICAL PEARL: The 'isolated deep pocket' is the most pathognomonic clinical sign of a vertical root fracture. REFERENCE: Kahler (2008)",
+    "clinicalPearl": "When a crack is accompanied by a localized 9mm pocket, the diagnosis shifts from 'cracked tooth' to 'vertical root fracture', and extraction is usually the only option.",
+    "reference": "Kahler (2008)"
+  },
+  {
+    "question": "The hydrodynamic theory is the most widely accepted explanation for dentinal hypersensitivity. According to this theory, which nerve fiber types are primarily responsible for the sharp, localized pain felt when a stimulus like cold air is applied to exposed dentin?",
+    "options": [
+      "Unmyelinated C-fibers",
+      "Myelinated A-delta fibers",
+      "Myelinated A-beta fibers",
+      "Unmyelinated A-gamma fibers"
+    ],
+    "correctAnswer": 1,
+    "category": "Pulp Biology & Pulp Testing",
+    "tier": 1,
+    "explanation": "CORRECT: [A-delta fibers are myelinated, have a low threshold, and are responsible for the sharp, rapid pain associated with the hydrodynamic theory]. INCORRECT: A - [C-fibers are unmyelinated and responsible for dull, aching, poorly localized pain]; C - [A-beta fibers primarily respond to mechanical stimulation (touch), not pain]; D - [A-gamma fibers are involved in motor control, not pulpal pain]. CLINICAL PEARL: A-delta fibers are located at the pulp-dentin junction, making them the first to respond to fluid movement in the tubules. REFERENCE: Brannstrom (1963)",
+    "clinicalPearl": "Sharp pain on cold means A-delta fibers are firing; dull, lingering pain means C-fibers are involved, often indicating irreversible pulpitis.",
+    "reference": "Brannstrom (1963)"
+  },
+  {
+    "question": "A 35-year-old male with Symptomatic Irreversible Pulpitis on tooth 46 fails to achieve pulpal anesthesia after two standard Inferior Alveolar Nerve Blocks (IANB) using 2% Lidocaine. The clinician confirms profound lip and tongue numbness. Which physiological mechanism best explains why the IANB often fails in 'hot' mandibular molars?",
+    "options": [
+      "Systemic alkalosis reducing the availability of the anesthetic base",
+      "Down-regulation of Tetrodotoxin-sensitive (TTX-S) sodium channels",
+      "Up-regulation of Tetrodotoxin-resistant (TTX-R) sodium channels",
+      "Increased local tissue pH causing the anesthetic to remain ionized"
+    ],
+    "correctAnswer": 2,
+    "category": "Local Anesthesia in Endodontics",
+    "tier": 3,
+    "explanation": "CORRECT: [In inflamed pulps, TTX-R sodium channels (specifically Nav 1.8 and Nav 1.9) are up-regulated; these channels are much less sensitive to lidocaine]. INCORRECT: A - [Systemic alkalosis is not relevant to local pulpal anesthesia]; B - [TTX-S channels are actually the ones inhibited by lidocaine; their down-regulation wouldn't explain failure]; D - [Tissue pH is relevant for local infiltration, but IANB is deposited in healthy tissue distant from the inflammation]. CLINICAL PEARL: When an IANB fails in a 'hot pulp', supplemental injections like intraosseous or intraligamentary are mandatory. REFERENCE: Hargreaves and Keiser (2002)",
+    "clinicalPearl": "The presence of TTX-resistant sodium channels in inflamed pulps explains why patients with 'profound' lip numbness can still feel pain during access.",
+    "reference": "Hargreaves and Keiser (2002)"
+  },
+  {
+    "question": "During the irrigation of a root canal, the clinician accidentally mixes Sodium Hypochlorite (NaOCl) and 2% Chlorhexidine (CHX). A brownish-orange precipitate forms immediately. Which specific chemical compound in this precipitate is of greatest clinical concern due to its potential carcinogenicity?",
+    "options": [
+      "Para-chloronitrobenzene",
+      "Para-chloroaniline",
+      "Calcium hydroxide",
+      "Sodium chloride"
+    ],
+    "correctAnswer": 1,
+    "category": "Pharmacology & Intracanal Medicaments",
+    "tier": 1,
+    "explanation": "CORRECT: [The reaction between NaOCl and CHX produces para-chloroaniline (PCA), which is a known toxin and potential carcinogen]. INCORRECT: A - [This is a related chemical but not the one formed in this reaction]; C - [Calcium hydroxide is an endodontic material, not a reaction product of NaOCl/CHX]; D - [Sodium chloride is common salt and not toxic]. CLINICAL PEARL: Always use an intermediate flush with saline or distilled water if switching between NaOCl and CHX. REFERENCE: Basrani et al. (2007)",
+    "clinicalPearl": "Para-chloroaniline not only poses a health risk but also forms a physical barrier that can occlude dentinal tubules and affect the seal.",
+    "reference": "Basrani et al. (2007)"
+  },
+  {
+    "question": "Which of the following microorganisms is most frequently isolated from persistent endodontic infections and is known for its ability to resist Calcium Hydroxide by utilizing a proton pump mechanism to maintain pH homeostasis?",
+    "options": [
+      "Porphyromonas gingivalis",
+      "Enterococcus faecalis",
+      "Actinomyces israelii",
+      "Candida albicans"
+    ],
+    "correctAnswer": 1,
+    "category": "Microbiology & Biofilms",
+    "tier": 1,
+    "explanation": "CORRECT: [Enterococcus faecalis is the classic 'escape artist' in failed endodontics, resisting high pH (up to 11.5) via its proton pump]. INCORRECT: A - [P. gingivalis is more common in primary infections and periodontitis]; C - [A. israelii is associated with extraradicular actinomycosis]; D - [C. albicans is a fungus that can be found in failures but is not the primary user of the proton pump for pH resistance]. CLINICAL PEARL: E. faecalis can survive as a monoculture in treated canals and withstand long periods of starvation. REFERENCE: Love (2001)",
+    "clinicalPearl": "The proton pump of E. faecalis effectively 'neutralizes' the high pH of Calcium Hydroxide, making NaOCl or CHX irrigation crucial for its elimination.",
+    "reference": "Love (2001)"
+  },
+  {
+    "question": "A meta-analysis of endodontic outcomes has shown that the presence of a preoperative periapical lesion significantly affects the success rate of root canal treatment. For a tooth with a preoperative lesion, what is the generally reported decrease in the success rate (prognosis) compared to a tooth without a lesion?",
+    "options": [
+      "Success rate decreases by approximately 5-10%",
+      "Success rate decreases by approximately 20-25%",
+      "Success rate decreases by approximately 40-50%",
+      "There is no statistically significant difference in success rates"
+    ],
+    "correctAnswer": 0,
+    "category": "Prognosis & Evidence-Based Outcomes",
+    "tier": 2,
+    "explanation": "CORRECT: [The 'Toronto Study' and other major outcomes research show that the presence of a lesion reduces the success rate from roughly 92-95% down to 82-85%]. INCORRECT: B - [20-25% is an overestimation of the impact of a simple periapical lesion]; C - [40-50% would imply a very poor prognosis, which is not the case for standard RCT]; D - [The difference is statistically and clinically significant]. CLINICAL PEARL: The presence of a periapical lesion is the single most important preoperative predictor of a lower success rate in primary endodontics. REFERENCE: Ng et al. (2008)",
+    "clinicalPearl": "Patients should be informed that while RCT is highly successful, the presence of an existing 'infection' (lesion) slightly lowers the statistical predictability of healing.",
+    "reference": "Ng et al. (2008)"
+  },
+  {
+    "question": "A 15-year-old female presents with tooth 11, which suffered a horizontal root fracture in the middle third after a trauma 24 hours ago. The coronal segment is mobile and displaced 2mm palatally. The tooth responds negatively to cold. According to IADT 2020 guidelines, what is the recommended management?",
+    "options": [
+      "Extract the tooth and replace it with a temporary Maryland bridge",
+      "Reposition the coronal segment and splint for 4 weeks",
+      "Perform immediate root canal treatment on both segments",
+      "Remove the coronal segment and perform a gingivectomy on the apical segment"
+    ],
+    "correctAnswer": 1,
+    "category": "Trauma Management (IADT 2020 guidelines)",
+    "tier": 3,
+    "explanation": "CORRECT: [IADT 2020 recommends repositioning the coronal segment and applying a flexible splint for 4 weeks. RCT is only done if necrosis is confirmed during follow-up]. INCORRECT: A - [Extraction is premature as many root-fractured teeth heal]; C - [Immediate RCT is contraindicated as the pulp may still be vital or could revascularize]; D - [This is a treatment for non-restorable fractures; middle-third fractures are often salvageable]. CLINICAL PEARL: In horizontal root fractures, the pulp in the apical segment almost always remains vital; only the coronal segment may require RCT if it becomes necrotic. REFERENCE: IADT 2020 Guidelines",
+    "clinicalPearl": "Root fractures have a surprisingly good prognosis; 'healing by hard tissue' is the ideal outcome where the two segments are reunited by dentin/cementum.",
+    "reference": "IADT 2020 Guidelines"
+  },
+  {
+    "question": "A clinician is evaluating a CBCT of tooth 14 to confirm a suspected vertical root fracture (VRF). A clear radiolucent line is visible in the axial view of the buccal root. However, the patient has a large cast post and core in that root. What is the most important consideration when interpreting this radiographic finding?",
+    "options": [
+      "The line is definitive evidence of a VRF and the tooth should be extracted",
+      "Beam hardening and 'star' artifacts from the post can mimic a fracture line",
+      "The axial view is the least reliable view for detecting vertical root fractures",
+      "The 0.2mm voxel size of the scan is more than sufficient to detect any VRF"
+    ],
+    "correctAnswer": 1,
+    "category": "CBCT Interpretation",
+    "tier": 4,
+    "explanation": "CORRECT: [Metallic objects like posts cause beam hardening and scattering artifacts (dark bands) that can be easily mistaken for a fracture line on CBCT]. INCORRECT: A - [Diagnosis should not be based on CBCT alone in the presence of artifacts]; C - [The axial view is actually the most reliable view for VRF detection, provided there are no artifacts]; D - [Even small voxels cannot overcome the physics of beam hardening from metal]. CLINICAL PEARL: Never diagnose a VRF based solely on a CBCT if a metal post is present in the root; clinical signs must correlate. REFERENCE: Fayad et al. (2012)",
+    "clinicalPearl": "Radiographic 'lines' in roots containing metal posts are often artifacts; look for 'halo' bone loss or deep isolated pockets to confirm a fracture.",
+    "reference": "Fayad et al. (2012)"
+  },
+  {
+    "question": "Which irrigation activation technique has been shown to be most effective at removing debris and the smear layer from the apical third of a curved canal while maintaining safety and preventing the extrusion of the irrigant?",
+    "options": [
+      "Manual dynamic activation with a master gutta-percha cone",
+      "Passive Ultrasonic Irrigation (PUI) with a small file",
+      "Negative pressure irrigation (e.g., EndoVac system)",
+      "Sonic activation using a flexible polymer tip"
+    ],
+    "correctAnswer": 2,
+    "category": "Irrigation & Obturation Protocols",
+    "tier": 3,
+    "explanation": "CORRECT: [Apical negative pressure (EndoVac) is the only system that consistently delivers irrigant to the full working length and removes it without the risk of apical extrusion]. INCORRECT: A - [Manual activation is better than passive but less effective than negative pressure]; B - [PUI is very effective for debris removal but carries a risk of extrusion if the needle is wedged]; D - [Sonic activation is effective but generally less powerful than ultrasonic or negative pressure systems for debris clearance]. CLINICAL PEARL: Apical negative pressure is the safest way to irrigate teeth with open apices or when high-pressure irrigation is risky. REFERENCE: Schoeffel (2008)",
+    "clinicalPearl": "The EndoVac system allows for high volumes of NaOCl at the working length without the risk of a 'hypochlorite accident'.",
+    "reference": "Schoeffel (2008)"
+  },
+  {
+    "question": "A clinician is instrumenting a mandibular second molar (tooth 47) and creates a ledge in the distobuccal canal at the mid-root level. What is the most appropriate ethical and clinical management of this mishap according to standard of care guidelines?",
+    "options": [
+      "Inform the patient of the incident and document the ledge in the clinical record",
+      "Attempt to bypass the ledge at all costs to ensure complete canal cleaning",
+      "Do not inform the patient as it is a common minor complication of treatment",
+      "Immediately refer to an oral surgeon for an extraction and implant placement"
+    ],
+    "correctAnswer": 0,
+    "category": "Endodontic Mishaps (separated instruments, perforations, ledges)",
+    "tier": 1,
+    "explanation": "CORRECT: [Informed consent and disclosure of complications are mandatory. Clinical management involves trying to bypass or cleaning to the ledge level]. INCORRECT: B - [Attempting to bypass 'at all costs' often leads to a perforation]; C - [Withholding information about a procedural complication is unethical and a violation of professional standards]; D - [Ledges are manageable complications and do not warrant immediate extraction]. CLINICAL PEARL: A ledge is not a failure of treatment, but failure to inform the patient about it is a failure of professional ethics. REFERENCE: AAE Code of Ethics",
+    "clinicalPearl": "Most ledges can be avoided by pre-curving all hand files and using NiTi files only after a secure glide path is established.",
+    "reference": "AAE Code of Ethics"
   }
 ]
